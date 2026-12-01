@@ -1,0 +1,125 @@
+{
+  "id": "5a81baa883d9445ca41c5b7184eb86a3",
+  "model": "Qwen LoRA",
+  "dataset": "GWSD-overlap-filtered.json",
+  "language": "All",
+  "config": {
+    "model": "Qwen LoRA",
+    "dataset": "GWSD-overlap-filtered.json",
+    "epochs": 1,
+    "batch": 2,
+    "length": 128,
+    "lr": 2e-05,
+    "seed": 42
+  },
+  "start": 1795354111.5293596,
+  "status": "READY",
+  "epochs": [
+    {
+      "train": 0.617132743306649,
+      "validation": 0.27195370987178835
+    }
+  ],
+  "checkpoint": "C:\\Users\\OMEN\\OneDrive\\Desktop\\jalvani\\models\\5a81baa883d9445ca41c5b7184eb86a3",
+  "seconds": 526.8769676685333,
+  "validation": {
+    "AGREE": {
+      "precision": 0.5368098159509203,
+      "recall": 0.7028112449799196,
+      "f1-score": 0.6086956521739131,
+      "support": 249.0
+    },
+    "DISAGREE": {
+      "precision": 0.42105263157894735,
+      "recall": 0.2222222222222222,
+      "f1-score": 0.2909090909090909,
+      "support": 108.0
+    },
+    "NEUTRAL": {
+      "precision": 0.5301724137931034,
+      "recall": 0.47674418604651164,
+      "f1-score": 0.5020408163265306,
+      "support": 258.0
+    },
+    "accuracy": 0.5235772357723577,
+    "macro avg": {
+      "precision": 0.49601162044099034,
+      "recall": 0.46725921774955115,
+      "f1-score": 0.46721518646984483,
+      "support": 615.0
+    },
+    "weighted avg": {
+      "precision": 0.5136972538876848,
+      "recall": 0.5235772357723577,
+      "f1-score": 0.5081462273524081,
+      "support": 615.0
+    },
+    "confusion": [
+      [
+        175,
+        15,
+        59
+      ],
+      [
+        34,
+        24,
+        50
+      ],
+      [
+        117,
+        18,
+        123
+      ]
+    ]
+  },
+  "test": {
+    "AGREE": {
+      "precision": 0.5154639175257731,
+      "recall": 0.6172839506172839,
+      "f1-score": 0.5617977528089888,
+      "support": 243.0
+    },
+    "DISAGREE": {
+      "precision": 0.26229508196721313,
+      "recall": 0.1523809523809524,
+      "f1-score": 0.1927710843373494,
+      "support": 105.0
+    },
+    "NEUTRAL": {
+      "precision": 0.5102040816326531,
+      "recall": 0.5020080321285141,
+      "f1-score": 0.5060728744939271,
+      "support": 249.0
+    },
+    "accuracy": 0.48743718592964824,
+    "macro avg": {
+      "precision": 0.42932102704187985,
+      "recall": 0.4238909783755835,
+      "f1-score": 0.42021390388008845,
+      "support": 597.0
+    },
+    "weighted avg": {
+      "precision": 0.4687429344922125,
+      "recall": 0.48743718592964824,
+      "f1-score": 0.47365153021272,
+      "support": 597.0
+    },
+    "confusion": [
+      [
+        150,
+        28,
+        65
+      ],
+      [
+        34,
+        16,
+        55
+      ],
+      [
+        107,
+        17,
+        125
+      ]
+    ]
+  }
+}

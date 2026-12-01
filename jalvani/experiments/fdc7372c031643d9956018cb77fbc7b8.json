@@ -1,0 +1,112 @@
+{
+  "id": "fdc7372c031643d9956018cb77fbc7b8",
+  "dataset": "GWSD-overlap-filtered.json",
+  "model": "Logistic regression",
+  "language": "All",
+  "seed": 42,
+  "C": 1,
+  "start": 1795353943.3243964,
+  "status": "READY",
+  "validation": {
+    "AGREE": {
+      "precision": 0.5216216216216216,
+      "recall": 0.7751004016064257,
+      "f1-score": 0.6235864297253635,
+      "support": 249.0
+    },
+    "DISAGREE": {
+      "precision": 0.6774193548387096,
+      "recall": 0.19444444444444445,
+      "f1-score": 0.302158273381295,
+      "support": 108.0
+    },
+    "NEUTRAL": {
+      "precision": 0.6121495327102804,
+      "recall": 0.5077519379844961,
+      "f1-score": 0.5550847457627118,
+      "support": 258.0
+    },
+    "accuracy": 0.5609756097560976,
+    "macro avg": {
+      "precision": 0.6037301697235372,
+      "recall": 0.49243226134512214,
+      "f1-score": 0.4936098162897901,
+      "support": 615.0
+    },
+    "weighted avg": {
+      "precision": 0.5869587862530354,
+      "recall": 0.5609756097560976,
+      "f1-score": 0.5384032177781708,
+      "support": 615.0
+    },
+    "confusion": [
+      [
+        193,
+        3,
+        53
+      ],
+      [
+        57,
+        21,
+        30
+      ],
+      [
+        120,
+        7,
+        131
+      ]
+    ]
+  },
+  "test": {
+    "AGREE": {
+      "precision": 0.5386904761904762,
+      "recall": 0.7448559670781894,
+      "f1-score": 0.6252158894645942,
+      "support": 243.0
+    },
+    "DISAGREE": {
+      "precision": 0.8333333333333334,
+      "recall": 0.14285714285714285,
+      "f1-score": 0.24390243902439024,
+      "support": 105.0
+    },
+    "NEUTRAL": {
+      "precision": 0.5967078189300411,
+      "recall": 0.5823293172690763,
+      "f1-score": 0.5894308943089431,
+      "support": 249.0
+    },
+    "accuracy": 0.5711892797319933,
+    "macro avg": {
+      "precision": 0.6562438761512835,
+      "recall": 0.4900141424014695,
+      "f1-score": 0.48618307426597585,
+      "support": 597.0
+    },
+    "weighted avg": {
+      "precision": 0.6147102724084856,
+      "recall": 0.5711892797319933,
+      "f1-score": 0.5432253097493873,
+      "support": 597.0
+    },
+    "confusion": [
+      [
+        181,
+        3,
+        59
+      ],
+      [
+        51,
+        15,
+        39
+      ],
+      [
+        104,
+        0,
+        145
+      ]
+    ]
+  },
+  "checkpoint": "C:\\Users\\OMEN\\OneDrive\\Desktop\\jalvani\\models\\fdc7372c031643d9956018cb77fbc7b8.joblib",
+  "seconds": 2.8098950386047363
+}

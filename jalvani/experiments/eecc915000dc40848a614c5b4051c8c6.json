@@ -1,0 +1,112 @@
+{
+  "id": "eecc915000dc40848a614c5b4051c8c6",
+  "dataset": "GWSD-overlap-filtered.json",
+  "model": "Balanced word + character SVM",
+  "language": "All",
+  "seed": 42,
+  "C": 1,
+  "start": 1795353953.8119283,
+  "status": "READY",
+  "validation": {
+    "AGREE": {
+      "precision": 0.5657894736842105,
+      "recall": 0.6907630522088354,
+      "f1-score": 0.6220614828209765,
+      "support": 249.0
+    },
+    "DISAGREE": {
+      "precision": 0.5,
+      "recall": 0.37962962962962965,
+      "f1-score": 0.43157894736842106,
+      "support": 108.0
+    },
+    "NEUTRAL": {
+      "precision": 0.5982532751091703,
+      "recall": 0.5310077519379846,
+      "f1-score": 0.5626283367556468,
+      "support": 258.0
+    },
+    "accuracy": 0.5691056910569106,
+    "macro avg": {
+      "precision": 0.5546809162644603,
+      "recall": 0.5338001445921499,
+      "f1-score": 0.5387562556483482,
+      "support": 615.0
+    },
+    "weighted avg": {
+      "precision": 0.5678551608545274,
+      "recall": 0.5691056910569106,
+      "f1-score": 0.5636779616604383,
+      "support": 615.0
+    },
+    "confusion": [
+      [
+        172,
+        15,
+        62
+      ],
+      [
+        37,
+        41,
+        30
+      ],
+      [
+        95,
+        26,
+        137
+      ]
+    ]
+  },
+  "test": {
+    "AGREE": {
+      "precision": 0.5578231292517006,
+      "recall": 0.6748971193415638,
+      "f1-score": 0.6108007448789572,
+      "support": 243.0
+    },
+    "DISAGREE": {
+      "precision": 0.5,
+      "recall": 0.3904761904761905,
+      "f1-score": 0.4385026737967914,
+      "support": 105.0
+    },
+    "NEUTRAL": {
+      "precision": 0.6018099547511312,
+      "recall": 0.5341365461847389,
+      "f1-score": 0.5659574468085107,
+      "support": 249.0
+    },
+    "accuracy": 0.5661641541038526,
+    "macro avg": {
+      "precision": 0.5532110280009439,
+      "recall": 0.5331699520008311,
+      "f1-score": 0.5384202884947531,
+      "support": 597.0
+    },
+    "weighted avg": {
+      "precision": 0.5659994960489027,
+      "recall": 0.5661641541038526,
+      "f1-score": 0.5617935779054755,
+      "support": 597.0
+    },
+    "confusion": [
+      [
+        164,
+        21,
+        58
+      ],
+      [
+        34,
+        41,
+        30
+      ],
+      [
+        96,
+        20,
+        133
+      ]
+    ]
+  },
+  "checkpoint": "C:\\Users\\OMEN\\OneDrive\\Desktop\\jalvani\\models\\eecc915000dc40848a614c5b4051c8c6.joblib",
+  "seconds": 6.319814443588257
+}

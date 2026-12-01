@@ -1,0 +1,417 @@
+{
+  "source": "GWSD-audited-v1.json",
+  "rows_before": {
+    "train": 3238,
+    "validation": 410,
+    "test": 398
+  },
+  "rows_used": {
+    "train": 3238,
+    "validation": 410,
+    "test": 396
+  },
+  "transfer_audit": {
+    "source": "GWSD-audited-v1.json",
+    "threshold": 0.9,
+    "initial_rows": 398,
+    "excluded_source_groups": 1,
+    "rows": 396,
+    "sources": 198,
+    "by_language": {
+      "Hindi": 198,
+      "Bengali": 198
+    },
+    "caveat": "Lexical screening cannot establish semantic independence or eliminate annotation differences."
+  },
+  "selection": {
+    "selected": {
+      "ids": [
+        "af19d3905db8403a9252fcf847d63a41",
+        "d7981af8dfb54fb488d8751ddadbe5fb"
+      ],
+      "models": [
+        "MuRIL weighted",
+        "IndicBERT v2 weighted"
+      ],
+      "validation": {
+        "Overall": {
+          "macro_f1": 0.601617493094538,
+          "accuracy": 0.624390243902439,
+          "weighted_f1": 0.6222280627978692,
+          "confusion": [
+            [
+              109,
+              13,
+              44
+            ],
+            [
+              25,
+              33,
+              14
+            ],
+            [
+              48,
+              10,
+              114
+            ]
+          ]
+        },
+        "Bengali": {
+          "macro_f1": 0.5832131578663735,
+          "accuracy": 0.6,
+          "weighted_f1": 0.597387017579556,
+          "confusion": [
+            [
+              50,
+              5,
+              28
+            ],
+            [
+              11,
+              16,
+              9
+            ],
+            [
+              25,
+              4,
+              57
+            ]
+          ]
+        },
+        "Hindi": {
+          "macro_f1": 0.6206008382938828,
+          "accuracy": 0.6487804878048781,
+          "weighted_f1": 0.6476303820496518,
+          "confusion": [
+            [
+              59,
+              8,
+              16
+            ],
+            [
+              14,
+              17,
+              5
+            ],
+            [
+              23,
+              6,
+              57
+            ]
+          ]
+        }
+      }
+    },
+    "comparisons": [
+      {
+        "ids": [
+          "af19d3905db8403a9252fcf847d63a41"
+        ],
+        "models": [
+          "MuRIL weighted"
+        ],
+        "validation": {
+          "Overall": {
+            "macro_f1": 0.5758171115407597,
+            "accuracy": 0.6,
+            "weighted_f1": 0.597781737593822,
+            "confusion": [
+              [
+                99,
+                14,
+                53
+              ],
+              [
+                27,
+                32,
+                13
+              ],
+              [
+                43,
+                14,
+                115
+              ]
+            ]
+          },
+          "Bengali": {
+            "macro_f1": 0.5651617400120394,
+            "accuracy": 0.5902439024390244,
+            "weighted_f1": 0.5867202644652623,
+            "confusion": [
+              [
+                48,
+                6,
+                29
+              ],
+              [
+                14,
+                15,
+                7
+              ],
+              [
+                22,
+                6,
+                58
+              ]
+            ]
+          },
+          "Hindi": {
+            "macro_f1": 0.5862853393011724,
+            "accuracy": 0.6097560975609756,
+            "weighted_f1": 0.6087927210187981,
+            "confusion": [
+              [
+                51,
+                8,
+                24
+              ],
+              [
+                13,
+                17,
+                6
+              ],
+              [
+                21,
+                8,
+                57
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ids": [
+          "d7981af8dfb54fb488d8751ddadbe5fb"
+        ],
+        "models": [
+          "IndicBERT v2 weighted"
+        ],
+        "validation": {
+          "Overall": {
+            "macro_f1": 0.5930420643575935,
+            "accuracy": 0.6170731707317073,
+            "weighted_f1": 0.6150747448279474,
+            "confusion": [
+              [
+                112,
+                13,
+                41
+              ],
+              [
+                23,
+                33,
+                16
+              ],
+              [
+                50,
+                14,
+                108
+              ]
+            ]
+          },
+          "Bengali": {
+            "macro_f1": 0.58192867790391,
+            "accuracy": 0.5951219512195122,
+            "weighted_f1": 0.5943534110263703,
+            "confusion": [
+              [
+                52,
+                6,
+                25
+              ],
+              [
+                10,
+                18,
+                8
+              ],
+              [
+                26,
+                8,
+                52
+              ]
+            ]
+          },
+          "Hindi": {
+            "macro_f1": 0.6033718206157964,
+            "accuracy": 0.6390243902439025,
+            "weighted_f1": 0.6352801449701244,
+            "confusion": [
+              [
+                60,
+                7,
+                16
+              ],
+              [
+                13,
+                15,
+                8
+              ],
+              [
+                24,
+                6,
+                56
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "ids": [
+          "af19d3905db8403a9252fcf847d63a41",
+          "d7981af8dfb54fb488d8751ddadbe5fb"
+        ],
+        "models": [
+          "MuRIL weighted",
+          "IndicBERT v2 weighted"
+        ],
+        "validation": {
+          "Overall": {
+            "macro_f1": 0.601617493094538,
+            "accuracy": 0.624390243902439,
+            "weighted_f1": 0.6222280627978692,
+            "confusion": [
+              [
+                109,
+                13,
+                44
+              ],
+              [
+                25,
+                33,
+                14
+              ],
+              [
+                48,
+                10,
+                114
+              ]
+            ]
+          },
+          "Bengali": {
+            "macro_f1": 0.5832131578663735,
+            "accuracy": 0.6,
+            "weighted_f1": 0.597387017579556,
+            "confusion": [
+              [
+                50,
+                5,
+                28
+              ],
+              [
+                11,
+                16,
+                9
+              ],
+              [
+                25,
+                4,
+                57
+              ]
+            ]
+          },
+          "Hindi": {
+            "macro_f1": 0.6206008382938828,
+            "accuracy": 0.6487804878048781,
+            "weighted_f1": 0.6476303820496518,
+            "confusion": [
+              [
+                59,
+                8,
+                16
+              ],
+              [
+                14,
+                17,
+                5
+              ],
+              [
+                23,
+                6,
+                57
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "test": {
+    "Overall": {
+      "macro_f1": 0.6175986083724588,
+      "accuracy": 0.6464646464646465,
+      "weighted_f1": 0.6453643795373539,
+      "confusion": [
+        [
+          107,
+          20,
+          35
+        ],
+        [
+          17,
+          33,
+          18
+        ],
+        [
+          40,
+          10,
+          116
+        ]
+      ]
+    },
+    "Bengali": {
+      "macro_f1": 0.6120149481889124,
+      "accuracy": 0.6363636363636364,
+      "weighted_f1": 0.6357626523923641,
+      "confusion": [
+        [
+          52,
+          10,
+          19
+        ],
+        [
+          10,
+          17,
+          7
+        ],
+        [
+          21,
+          5,
+          57
+        ]
+      ]
+    },
+    "Hindi": {
+      "macro_f1": 0.6231816300192369,
+      "accuracy": 0.6565656565656566,
+      "weighted_f1": 0.6550056780826011,
+      "confusion": [
+        [
+          55,
+          10,
+          16
+        ],
+        [
+          7,
+          16,
+          11
+        ],
+        [
+          19,
+          5,
+          59
+        ]
+      ]
+    }
+  },
+  "workspace": "C:\\Users\\OMEN\\OneDrive\\Desktop\\jalvani\\logs\\examiner-gwsd-cdb5b98d\\retrained",
+  "config": {
+    "models": [
+      "indicbert",
+      "muril"
+    ],
+    "epochs": 3,
+    "length": 112,
+    "batch": 8,
+    "accumulation": 2
+  }
+}

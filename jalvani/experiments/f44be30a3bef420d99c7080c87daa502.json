@@ -1,0 +1,89 @@
+{
+  "id": "f44be30a3bef420d99c7080c87daa502",
+  "model": "Qwen LoRA",
+  "dataset": "GWSD-audited-v1.json",
+  "language": "All",
+  "config": {
+    "model": "Qwen LoRA",
+    "dataset": "GWSD-audited-v1.json",
+    "seed": 42,
+    "lr": 2e-05,
+    "epochs": 1,
+    "batch": 4,
+    "length": 128,
+    "accumulation": 2,
+    "weight_decay": 0.01,
+    "warmup": 0.05,
+    "checkpointing": true,
+    "validation_only": true,
+    "four_bit": true
+  },
+  "start": 1795456353.4255545,
+  "status": "READY",
+  "epochs": [
+    {
+      "train": 1.7453659706758033,
+      "validation": 0.3680975698843235
+    }
+  ],
+  "dataset_sha256": "8b17209ead0976fc4ee6e31d6828b36b6c6e759ccd75df5b49836a6b9f68eb97",
+  "progress": {
+    "epoch": 1,
+    "stage": "validation",
+    "batch": 150,
+    "batches": 154,
+    "loss": 0.3660936172803243
+  },
+  "checkpoint": "C:\\Users\\OMEN\\OneDrive\\Desktop\\jalvani\\models\\f44be30a3bef420d99c7080c87daa502",
+  "validation": {
+    "AGREE": {
+      "precision": 0.41228070175438597,
+      "recall": 0.7550200803212851,
+      "f1-score": 0.5333333333333333,
+      "support": 249.0
+    },
+    "DISAGREE": {
+      "precision": 0.1875,
+      "recall": 0.027777777777777776,
+      "f1-score": 0.04838709677419355,
+      "support": 108.0
+    },
+    "NEUTRAL": {
+      "precision": 0.43356643356643354,
+      "recall": 0.24031007751937986,
+      "f1-score": 0.3092269326683292,
+      "support": 258.0
+    },
+    "accuracy": 0.4113821138211382,
+    "macro avg": {
+      "precision": 0.3444490451069398,
+      "recall": 0.3410359785394809,
+      "f1-score": 0.29698245425861863,
+      "support": 615.0
+    },
+    "weighted avg": {
+      "precision": 0.38173664162110893,
+      "recall": 0.4113821138211382,
+      "f1-score": 0.3541566749268973,
+      "support": 615.0
+    },
+    "confusion": [
+      [
+        188,
+        5,
+        56
+      ],
+      [
+        80,
+        3,
+        25
+      ],
+      [
+        188,
+        8,
+        62
+      ]
+    ]
+  },
+  "seconds": 630.9071319103241
+}

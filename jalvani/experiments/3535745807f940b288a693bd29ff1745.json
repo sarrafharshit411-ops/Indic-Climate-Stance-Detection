@@ -1,0 +1,282 @@
+{
+  "id": "3535745807f940b288a693bd29ff1745",
+  "model": "mDeBERTa NLI",
+  "status": "READY",
+  "dataset": "GWSD-audited-v1.json",
+  "language": "All",
+  "start": 1795522739.2427602,
+  "config": {
+    "base": "C:\\Users\\OMEN\\AppData\\Local\\GWSD-AI\\pretrained\\8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c",
+    "length": 160,
+    "seeds": [
+      123
+    ],
+    "epochs": 4,
+    "lr": 1e-05,
+    "batch": 8,
+    "effective_batch": 16,
+    "weight_power": 0.75,
+    "freeze_word_embeddings": true,
+    "source_checkpoint": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "source_revision": "8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c",
+    "initial_label_order": [
+      0,
+      2,
+      1
+    ],
+    "hypothesis": "Climate change and global warming is a serious concern.",
+    "validation_only": true,
+    "precision": "fp32",
+    "attention": "eager",
+    "accumulation": 2,
+    "patience": 2,
+    "trial_name": "mDeBERTa smoothed NLI",
+    "label_smoothing": 0.06,
+    "scheduler": "cosine",
+    "warmup": 0.08
+  },
+  "checkpoint": "C:\\Users\\OMEN\\OneDrive\\Desktop\\jalvani\\models\\3535745807f940b288a693bd29ff1745",
+  "epochs": [
+    {
+      "seed": 123,
+      "epoch": 1,
+      "validation_macro_f1": 0.6199201045813054,
+      "train_loss": 1.0657031827263141,
+      "validation_loss": 0.8200493440395449
+    },
+    {
+      "seed": 123,
+      "epoch": 2,
+      "validation_macro_f1": 0.6252361470515156,
+      "train_loss": 0.7812815580124918,
+      "validation_loss": 0.8335348648753592
+    },
+    {
+      "seed": 123,
+      "epoch": 3,
+      "validation_macro_f1": 0.6309490573815473,
+      "train_loss": 0.6651597644790614,
+      "validation_loss": 0.8675731147207865
+    },
+    {
+      "seed": 123,
+      "epoch": 4,
+      "validation_macro_f1": 0.6355601673574156,
+      "train_loss": 0.5895238640031925,
+      "validation_loss": 0.8899847185708643
+    }
+  ],
+  "family": "notebook-replacement",
+  "worker_pid": 1520,
+  "worker_started": 1795522302.9089963,
+  "dataset_sha256": "8b17209ead0976fc4ee6e31d6828b36b6c6e759ccd75df5b49836a6b9f68eb97",
+  "progress": {
+    "epoch": 4,
+    "stage": "train seed 123",
+    "batch": 600,
+    "batches": 608
+  },
+  "validation": {
+    "AGREE": {
+      "precision": 0.6602316602316602,
+      "recall": 0.6867469879518072,
+      "f1-score": 0.6732283464566929,
+      "support": 249.0
+    },
+    "DISAGREE": {
+      "precision": 0.6043956043956044,
+      "recall": 0.5092592592592593,
+      "f1-score": 0.5527638190954773,
+      "support": 108.0
+    },
+    "NEUTRAL": {
+      "precision": 0.6716981132075471,
+      "recall": 0.689922480620155,
+      "f1-score": 0.6806883365200764,
+      "support": 258.0
+    },
+    "accuracy": 0.656910569105691,
+    "macro avg": {
+      "precision": 0.6454417926116038,
+      "recall": 0.6286429092770738,
+      "f1-score": 0.6355601673574156,
+      "support": 615.0
+    },
+    "weighted avg": {
+      "precision": 0.6552366209430176,
+      "recall": 0.656910569105691,
+      "f1-score": 0.6552031569954598,
+      "support": 615.0
+    },
+    "confusion": [
+      [
+        171,
+        13,
+        65
+      ],
+      [
+        31,
+        55,
+        22
+      ],
+      [
+        57,
+        23,
+        178
+      ]
+    ],
+    "language_reports": {
+      "Bengali": {
+        "AGREE": {
+          "precision": 0.6547619047619048,
+          "recall": 0.6626506024096386,
+          "f1-score": 0.6586826347305389,
+          "support": 83.0
+        },
+        "DISAGREE": {
+          "precision": 0.6428571428571429,
+          "recall": 0.5,
+          "f1-score": 0.5625,
+          "support": 36.0
+        },
+        "NEUTRAL": {
+          "precision": 0.6666666666666666,
+          "recall": 0.7209302325581395,
+          "f1-score": 0.6927374301675978,
+          "support": 86.0
+        },
+        "accuracy": 0.6585365853658537,
+        "macro avg": {
+          "precision": 0.6547619047619048,
+          "recall": 0.6278602783225927,
+          "f1-score": 0.6379733549660456,
+          "support": 205.0
+        },
+        "weighted avg": {
+          "precision": 0.6576655052264807,
+          "recall": 0.6585365853658537,
+          "f1-score": 0.6560784276929177,
+          "support": 205.0
+        },
+        "confusion": [
+          [
+            55,
+            4,
+            24
+          ],
+          [
+            11,
+            18,
+            7
+          ],
+          [
+            18,
+            6,
+            62
+          ]
+        ]
+      },
+      "English": {
+        "AGREE": {
+          "precision": 0.6989247311827957,
+          "recall": 0.7831325301204819,
+          "f1-score": 0.7386363636363636,
+          "support": 83.0
+        },
+        "DISAGREE": {
+          "precision": 0.7419354838709677,
+          "recall": 0.6388888888888888,
+          "f1-score": 0.6865671641791045,
+          "support": 36.0
+        },
+        "NEUTRAL": {
+          "precision": 0.7407407407407407,
+          "recall": 0.6976744186046512,
+          "f1-score": 0.718562874251497,
+          "support": 86.0
+        },
+        "accuracy": 0.7219512195121951,
+        "macro avg": {
+          "precision": 0.7272003185981681,
+          "recall": 0.7065652792046739,
+          "f1-score": 0.7145888006889883,
+          "support": 205.0
+        },
+        "weighted avg": {
+          "precision": 0.724020164932832,
+          "recall": 0.7219512195121951,
+          "f1-score": 0.7210714306238765,
+          "support": 205.0
+        },
+        "confusion": [
+          [
+            65,
+            3,
+            15
+          ],
+          [
+            7,
+            23,
+            6
+          ],
+          [
+            21,
+            5,
+            60
+          ]
+        ]
+      },
+      "Hindi": {
+        "AGREE": {
+          "precision": 0.6219512195121951,
+          "recall": 0.6144578313253012,
+          "f1-score": 0.6181818181818182,
+          "support": 83.0
+        },
+        "DISAGREE": {
+          "precision": 0.4375,
+          "recall": 0.3888888888888889,
+          "f1-score": 0.4117647058823529,
+          "support": 36.0
+        },
+        "NEUTRAL": {
+          "precision": 0.6153846153846154,
+          "recall": 0.6511627906976745,
+          "f1-score": 0.632768361581921,
+          "support": 86.0
+        },
+        "accuracy": 0.5902439024390244,
+        "macro avg": {
+          "precision": 0.5582786116322702,
+          "recall": 0.5515031703039549,
+          "f1-score": 0.5542382952153639,
+          "support": 205.0
+        },
+        "weighted avg": {
+          "precision": 0.5868050153297031,
+          "recall": 0.5902439024390244,
+          "f1-score": 0.5880521922775649,
+          "support": 205.0
+        },
+        "confusion": [
+          [
+            51,
+            6,
+            26
+          ],
+          [
+            13,
+            14,
+            9
+          ],
+          [
+            18,
+            12,
+            56
+          ]
+        ]
+      }
+    }
+  },
+  "seconds": 620.0547618865967
+}

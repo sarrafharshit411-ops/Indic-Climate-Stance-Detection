@@ -1,0 +1,72 @@
+{
+  "id": "59718697ba804493b32984fdfd95af1b",
+  "model": "Linear SVM",
+  "dataset": "GWSD-audited-v1.json",
+  "language": "All",
+  "family": "classical-lab",
+  "start": 1795455253.9492538,
+  "status": "READY",
+  "config": {
+    "seed": 42,
+    "trial": 2,
+    "word_ngram": 3,
+    "char_ngram": null,
+    "min_df": 2,
+    "alpha": 0.1,
+    "C": 0.5,
+    "balanced": true
+  },
+  "dataset_sha256": "8b17209ead0976fc4ee6e31d6828b36b6c6e759ccd75df5b49836a6b9f68eb97",
+  "checkpoint": "C:\\Users\\OMEN\\OneDrive\\Desktop\\jalvani\\models\\59718697ba804493b32984fdfd95af1b.joblib",
+  "validation": {
+    "AGREE": {
+      "precision": 0.5659722222222222,
+      "recall": 0.6546184738955824,
+      "f1-score": 0.6070763500931099,
+      "support": 249.0
+    },
+    "DISAGREE": {
+      "precision": 0.4583333333333333,
+      "recall": 0.4074074074074074,
+      "f1-score": 0.43137254901960786,
+      "support": 108.0
+    },
+    "NEUTRAL": {
+      "precision": 0.6103896103896104,
+      "recall": 0.5465116279069767,
+      "f1-score": 0.5766871165644172,
+      "support": 258.0
+    },
+    "accuracy": 0.5658536585365853,
+    "macro avg": {
+      "precision": 0.5448983886483886,
+      "recall": 0.5361791697366555,
+      "f1-score": 0.5383786718923783,
+      "support": 615.0
+    },
+    "weighted avg": {
+      "precision": 0.5657034192095167,
+      "recall": 0.5658536585365853,
+      "f1-score": 0.5634723943754824,
+      "support": 615.0
+    },
+    "confusion": [
+      [
+        163,
+        24,
+        62
+      ],
+      [
+        36,
+        44,
+        28
+      ],
+      [
+        89,
+        28,
+        141
+      ]
+    ]
+  },
+  "seconds": 0.7875196933746338
+}

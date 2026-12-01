@@ -1,0 +1,9 @@
+{
+  "rows": {
+    "train": 700,
+    "validation": 150,
+    "test": 150
+  },
+  "excluded_training_groups": [],
+  "archive_sha256": "efe9d1e40c48ed076ab9409cbe2f564ae13baf3c805f15b902ae56e42fb64da6"
+}

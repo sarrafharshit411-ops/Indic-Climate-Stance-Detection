@@ -1,0 +1,33 @@
+{
+  "languages": [
+    {
+      "language": "English",
+      "Macro-F1": 71.18
+    },
+    {
+      "language": "Hindi",
+      "Macro-F1": 61.86
+    },
+    {
+      "language": "Bengali",
+      "Macro-F1": 59.87
+    }
+  ],
+  "portable": [
+    {
+      "model": "word-logistic",
+      "f1": 54.93,
+      "accuracy": 57.1
+    },
+    {
+      "model": "word-svm",
+      "f1": 55.11,
+      "accuracy": 57.54
+    },
+    {
+      "model": "word-char-svm",
+      "f1": 55.04,
+      "accuracy": 56.81
+    }
+  ]
+}

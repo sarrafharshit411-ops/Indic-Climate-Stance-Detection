@@ -1,0 +1,17 @@
+{
+  "dataset": "GWSD-conflict-filtered-v1.json",
+  "sha256": "12741877bd893a8f69cbb307ac62eeab5e7c1387652492ad1b07731fe640935d",
+  "excluded_training_source_ids": [
+    "1_0_t13",
+    "2_2_t18",
+    "3_6_t13",
+    "4_5_t4"
+  ],
+  "added_training_rows": 0,
+  "rejected_authored_groups": [],
+  "counts": {
+    "train": 4845,
+    "validation": 615,
+    "test": 597
+  }
+}

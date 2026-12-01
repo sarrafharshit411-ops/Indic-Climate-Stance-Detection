@@ -1,0 +1,6 @@
+-r requirements.txt
+transformers==5.23.0
+accelerate==1.16.0
+peft==0.22.0
+bitsandbytes==0.50.2
+sentencepiece==0.2.3

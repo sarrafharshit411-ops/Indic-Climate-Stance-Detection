@@ -1,0 +1,105 @@
+{
+  "id": "592a2038f9764e1983e41da819928fb2",
+  "model": "mBERT ensemble",
+  "status": "FAILED",
+  "dataset": "GWSD-overlap-filtered.json",
+  "language": "All",
+  "start": 1795378500.1697168,
+  "config": {
+    "base": "google-bert/bert-base-multilingual-cased",
+    "length": 256,
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "epochs": 5,
+    "lr": 3e-05,
+    "batch": 8,
+    "effective_batch": 16,
+    "weight_power": 0.5,
+    "freeze_word_embeddings": true
+  },
+  "checkpoint": "C:\\Users\\OMEN\\OneDrive\\Desktop\\jalvani\\models\\592a2038f9764e1983e41da819928fb2",
+  "epochs": [
+    {
+      "seed": 42,
+      "epoch": 1,
+      "validation_macro_f1": 0.4995540270168654
+    },
+    {
+      "seed": 42,
+      "epoch": 2,
+      "validation_macro_f1": 0.5326655119120399
+    },
+    {
+      "seed": 42,
+      "epoch": 3,
+      "validation_macro_f1": 0.6004334903011476
+    },
+    {
+      "seed": 42,
+      "epoch": 4,
+      "validation_macro_f1": 0.5501785898744628
+    },
+    {
+      "seed": 42,
+      "epoch": 5,
+      "validation_macro_f1": 0.577053810970353
+    },
+    {
+      "seed": 123,
+      "epoch": 1,
+      "validation_macro_f1": 0.5367260559322785
+    },
+    {
+      "seed": 123,
+      "epoch": 2,
+      "validation_macro_f1": 0.5886277248818957
+    },
+    {
+      "seed": 123,
+      "epoch": 3,
+      "validation_macro_f1": 0.5762493838360371
+    },
+    {
+      "seed": 123,
+      "epoch": 4,
+      "validation_macro_f1": 0.5535417516725928
+    },
+    {
+      "seed": 123,
+      "epoch": 5,
+      "validation_macro_f1": 0.5370380419511486
+    },
+    {
+      "seed": 2026,
+      "epoch": 1,
+      "validation_macro_f1": 0.5346139052769038
+    },
+    {
+      "seed": 2026,
+      "epoch": 2,
+      "validation_macro_f1": 0.5293293873277173
+    },
+    {
+      "seed": 2026,
+      "epoch": 3,
+      "validation_macro_f1": 0.5642749232047443
+    },
+    {
+      "seed": 2026,
+      "epoch": 4,
+      "validation_macro_f1": 0.5266894463461994
+    }
+  ],
+  "family": "notebook-replacement",
+  "progress": {
+    "epoch": 5,
+    "stage": "train seed 2026",
+    "batch": 500,
+    "batches": 610
+  },
+  "error": "Traceback (most recent call last):\n  File \"C:\\Users\\OMEN\\OneDrive\\Desktop\\jalvani\\train_replacements.py\", line 59, in train_one\n    save(path,r)\n  File \"C:\\Users\\OMEN\\OneDrive\\Desktop\\jalvani\\backend\\core.py\", line 44, in save\n    temp.replace(path)\n  File \"C:\\Program Files\\Python312\\Lib\\pathlib.py\", line 1376, in replace\n    os.replace(self, target)\nPermissionError: [WinError 5] Access is denied: 'C:\\\\Users\\\\OMEN\\\\OneDrive\\\\Desktop\\\\GWSD_AI_Project\\\\experiments\\\\592a2038f9764e1983e41da819928fb2.tmp' -> 'C:\\\\Users\\\\OMEN\\\\OneDrive\\\\Desktop\\\\GWSD_AI_Project\\\\experiments\\\\592a2038f9764e1983e41da819928fb2.json'\n",
+  "seconds": 884.993331193924
+}

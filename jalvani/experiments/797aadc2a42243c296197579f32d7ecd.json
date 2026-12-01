@@ -1,0 +1,226 @@
+{
+  "id": "797aadc2a42243c296197579f32d7ecd",
+  "model": "Multilingual MiniLM + SVM",
+  "dataset": "GWSD-overlap-filtered.json",
+  "language": "All",
+  "start": 1795376500.033095,
+  "status": "READY",
+  "seed": 42,
+  "candidates": [
+    {
+      "kernel": "linear",
+      "C": 0.3,
+      "class_weight": null,
+      "validation_macro_f1": 0.5219150329728112
+    },
+    {
+      "kernel": "linear",
+      "C": 0.3,
+      "class_weight": "balanced",
+      "validation_macro_f1": 0.5598113983704264
+    },
+    {
+      "kernel": "linear",
+      "C": 1,
+      "class_weight": null,
+      "validation_macro_f1": 0.546238029144012
+    },
+    {
+      "kernel": "linear",
+      "C": 1,
+      "class_weight": "balanced",
+      "validation_macro_f1": 0.574967050130973
+    },
+    {
+      "kernel": "linear",
+      "C": 4,
+      "class_weight": null,
+      "validation_macro_f1": 0.5784180770342243
+    },
+    {
+      "kernel": "linear",
+      "C": 4,
+      "class_weight": "balanced",
+      "validation_macro_f1": 0.5748476086225859
+    },
+    {
+      "kernel": "linear",
+      "C": 16,
+      "class_weight": null,
+      "validation_macro_f1": 0.5570071331515041
+    },
+    {
+      "kernel": "linear",
+      "C": 16,
+      "class_weight": "balanced",
+      "validation_macro_f1": 0.5926650527840982
+    },
+    {
+      "kernel": "rbf",
+      "C": 0.3,
+      "class_weight": null,
+      "validation_macro_f1": 0.5093917226147329
+    },
+    {
+      "kernel": "rbf",
+      "C": 0.3,
+      "class_weight": "balanced",
+      "validation_macro_f1": 0.5516417483734329
+    },
+    {
+      "kernel": "rbf",
+      "C": 1,
+      "class_weight": null,
+      "validation_macro_f1": 0.5382001599271821
+    },
+    {
+      "kernel": "rbf",
+      "C": 1,
+      "class_weight": "balanced",
+      "validation_macro_f1": 0.5978027463640059
+    },
+    {
+      "kernel": "rbf",
+      "C": 4,
+      "class_weight": null,
+      "validation_macro_f1": 0.5739167668791126
+    },
+    {
+      "kernel": "rbf",
+      "C": 4,
+      "class_weight": "balanced",
+      "validation_macro_f1": 0.5814956538394324
+    },
+    {
+      "kernel": "rbf",
+      "C": 16,
+      "class_weight": null,
+      "validation_macro_f1": 0.5440622309582175
+    },
+    {
+      "kernel": "rbf",
+      "C": 16,
+      "class_weight": "balanced",
+      "validation_macro_f1": 0.5524643175627654
+    }
+  ],
+  "encoder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "config": {
+    "kernel": "rbf",
+    "C": 1,
+    "class_weight": "balanced"
+  },
+  "validation": {
+    "AGREE": {
+      "precision": 0.6028880866425993,
+      "recall": 0.6706827309236948,
+      "f1-score": 0.6349809885931559,
+      "support": 249.0
+    },
+    "DISAGREE": {
+      "precision": 0.5132743362831859,
+      "recall": 0.5370370370370371,
+      "f1-score": 0.5248868778280543,
+      "support": 108.0
+    },
+    "NEUTRAL": {
+      "precision": 0.68,
+      "recall": 0.5930232558139535,
+      "f1-score": 0.6335403726708074,
+      "support": 258.0
+    },
+    "accuracy": 0.6146341463414634,
+    "macro avg": {
+      "precision": 0.5987208076419285,
+      "recall": 0.6002476745915618,
+      "f1-score": 0.5978027463640059,
+      "support": 615.0
+    },
+    "weighted avg": {
+      "precision": 0.619500425841612,
+      "recall": 0.6146341463414634,
+      "f1-score": 0.6150430327060065,
+      "support": 615.0
+    },
+    "confusion": [
+      [
+        167,
+        21,
+        61
+      ],
+      [
+        39,
+        58,
+        11
+      ],
+      [
+        71,
+        34,
+        153
+      ]
+    ],
+    "language_macro_f1": {
+      "English": 0.6424047010873358,
+      "Hindi": 0.6326018326018327,
+      "Bengali": 0.5159416291578329
+    }
+  },
+  "test": {
+    "AGREE": {
+      "precision": 0.61328125,
+      "recall": 0.6460905349794238,
+      "f1-score": 0.6292585170340681,
+      "support": 243.0
+    },
+    "DISAGREE": {
+      "precision": 0.47413793103448276,
+      "recall": 0.5238095238095238,
+      "f1-score": 0.497737556561086,
+      "support": 105.0
+    },
+    "NEUTRAL": {
+      "precision": 0.6622222222222223,
+      "recall": 0.5983935742971888,
+      "f1-score": 0.6286919831223629,
+      "support": 249.0
+    },
+    "accuracy": 0.6046901172529313,
+    "macro avg": {
+      "precision": 0.5832138010855683,
+      "recall": 0.5894312110287121,
+      "f1-score": 0.5852293522391724,
+      "support": 597.0
+    },
+    "weighted avg": {
+      "precision": 0.6092213732696047,
+      "recall": 0.6046901172529313,
+      "f1-score": 0.6058903967766515,
+      "support": 597.0
+    },
+    "confusion": [
+      [
+        157,
+        34,
+        52
+      ],
+      [
+        26,
+        55,
+        24
+      ],
+      [
+        73,
+        27,
+        149
+      ]
+    ],
+    "language_macro_f1": {
+      "English": 0.6396087117017349,
+      "Hindi": 0.6169575498843791,
+      "Bengali": 0.49356923269966746
+    }
+  },
+  "checkpoint": "C:\\Users\\OMEN\\OneDrive\\Desktop\\jalvani\\models\\797aadc2a42243c296197579f32d7ecd.joblib",
+  "seconds": 167.54367065429688
+}

@@ -1,0 +1,17 @@
+{
+  "dataset": "GWSD-stance-contrast-v1.json",
+  "sha256": "c4529360b73160e2fd3b8bcb00dcd28dba4051f06fec52425c2e4b00a7e2f98b",
+  "excluded_training_source_ids": [
+    "1_0_t13",
+    "2_2_t18",
+    "3_6_t13",
+    "4_5_t4"
+  ],
+  "added_training_rows": 72,
+  "rejected_authored_groups": [],
+  "counts": {
+    "train": 4917,
+    "validation": 615,
+    "test": 597
+  }
+}

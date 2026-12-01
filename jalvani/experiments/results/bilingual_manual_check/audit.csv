@@ -1,0 +1,25 @@
+﻿Id,text,language,expected,csv_prediction,live_prediction
+001,बढ़ती गर्मी हमारे खेतों के लिए गंभीर खतरा है।,Hindi,AGREES,AGREES,AGREES
+002,"मैं पहले इसे अफवाह मानता था, अब जलवायु संकट की चिंता है।",Hindi,AGREES,DISAGREES,DISAGREES
+003,उत्सर्जन घटाने में देरी अगली पीढ़ी को महंगी पड़ेगी।,Hindi,AGREES,AGREES,AGREES
+004,समुद्र का बढ़ता स्तर हमारे तटीय गाँव का भविष्य छीन सकता है।,Hindi,AGREES,AGREES,AGREES
+005,जलवायु बदलाव से डरने की कोई वजह नहीं है।,Hindi,DISAGREES,DISAGREES,DISAGREES
+006,"धरती थोड़ी गर्म हो भी जाए तो क्या, इसे संकट कहना गलत है।",Hindi,DISAGREES,DISAGREES,DISAGREES
+007,मेरे हिसाब से ग्लोबल वार्मिंग का खतरा पूरी तरह मनगढ़ंत है।,Hindi,DISAGREES,DISAGREES,DISAGREES
+008,"लोग इसे आपदा बताते हैं, मुझे जलवायु परिवर्तन मामूली बात लगता है।",Hindi,DISAGREES,DISAGREES,DISAGREES
+009,आज मौसम बहुत खराब है।,Hindi,NEUTRAL,NEUTRAL,NEUTRAL
+010,जलवायु परिवर्तन पर बहस किस कमरे में होगी?,Hindi,NEUTRAL,NEUTRAL,NEUTRAL
+011,रिपोर्ट पढ़े बिना मैं इस मुद्दे पर राय नहीं दूँगा।,Hindi,NEUTRAL,NEUTRAL,NEUTRAL
+012,मैंने तापमान के आँकड़े तालिका में रख दिए हैं।,Hindi,NEUTRAL,NEUTRAL,NEUTRAL
+013,বদলে যাওয়া জলবায়ু নিয়ে আমি সত্যিই চিন্তিত।,Bengali,AGREES,AGREES,AGREES
+014,সমুদ্রের জল বাড়লে আমাদের দ্বীপের মানুষ কোথায় যাবে? এই বিপদ এখনই সামলাতে হবে।,Bengali,AGREES,AGREES,AGREES
+015,তাপপ্রবাহের ঝুঁকি কমাতে নিঃসরণ কমানো জরুরি।,Bengali,AGREES,AGREES,AGREES
+016,"আগে পাত্তা দিইনি, এখন বুঝি উষ্ণায়ন আমাদের ভবিষ্যতের জন্য বড় হুমকি।",Bengali,AGREES,AGREES,AGREES
+017,বিশ্ব উষ্ণায়ন নিয়ে এত ভয়ের কিছু নেই।,Bengali,DISAGREES,DISAGREES,DISAGREES
+018,আমার মতে জলবায়ু সংকট কথাটাই বাড়াবাড়ি।,Bengali,DISAGREES,DISAGREES,DISAGREES
+019,পৃথিবী গরম হলেও তাতে আমাদের কোনও ক্ষতি হবে বলে মনে করি না।,Bengali,DISAGREES,DISAGREES,DISAGREES
+020,"লোকে বিপদ বলছে, কিন্তু জলবায়ু বদলকে আমি সমস্যা বলেই মানি না।",Bengali,DISAGREES,DISAGREES,DISAGREES
+021,আজকের আবহাওয়া খুব বাজে।,Bengali,NEUTRAL,NEUTRAL,NEUTRAL
+022,জলবায়ু নিয়ে আলোচনাটা কখন শুরু হবে?,Bengali,NEUTRAL,NEUTRAL,NEUTRAL
+023,এই বিষয়ে এখনও কোনও মত গড়ে ওঠেনি আমার।,Bengali,NEUTRAL,NEUTRAL,NEUTRAL
+024,গত বছরের তাপমাত্রার তালিকাটা ইমেলে পাঠালাম।,Bengali,NEUTRAL,NEUTRAL,NEUTRAL

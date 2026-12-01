@@ -1,0 +1,43 @@
+{
+  "id": "949d08f24f5b47b4a236d60d0f4e780c",
+  "model": "mDeBERTa NLI",
+  "status": "FAILED",
+  "dataset": "GWSD-audited-v1.json",
+  "language": "All",
+  "start": 1795522233.2142644,
+  "config": {
+    "base": "C:\\Users\\OMEN\\AppData\\Local\\GWSD-AI\\pretrained\\8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c",
+    "length": 160,
+    "seeds": [
+      42
+    ],
+    "epochs": 4,
+    "lr": 2e-05,
+    "batch": 8,
+    "effective_batch": 16,
+    "weight_power": 0.5,
+    "freeze_word_embeddings": true,
+    "source_checkpoint": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "source_revision": "8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c",
+    "initial_label_order": [
+      0,
+      2,
+      1
+    ],
+    "hypothesis": "Climate change and global warming is a serious concern.",
+    "validation_only": true,
+    "precision": "fp32",
+    "accumulation": 2,
+    "patience": 2,
+    "trial_name": "mDeBERTa class-balanced NLI",
+    "warmup": 0.1
+  },
+  "checkpoint": "C:\\Users\\OMEN\\OneDrive\\Desktop\\jalvani\\models\\949d08f24f5b47b4a236d60d0f4e780c",
+  "epochs": [],
+  "family": "notebook-replacement",
+  "worker_pid": 21456,
+  "worker_started": 1795522219.737094,
+  "dataset_sha256": "8b17209ead0976fc4ee6e31d6828b36b6c6e759ccd75df5b49836a6b9f68eb97",
+  "error": "Traceback (most recent call last):\n  File \"C:\\Users\\OMEN\\OneDrive\\Desktop\\jalvani\\train_replacements.py\", line 130, in _train_one\n    if not torch.isfinite(loss).item():raise FloatingPointError('Non-finite training loss')\n                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFloatingPointError: Non-finite training loss\n",
+  "seconds": 9.459230422973633
+}

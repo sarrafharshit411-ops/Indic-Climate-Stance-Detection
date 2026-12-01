@@ -1,0 +1,12 @@
+{
+  "id": "7d0372143e6f403d979241bf9d0107c8",
+  "dataset": "GWSD multilingual archive",
+  "model": "Logistic regression",
+  "language": "All",
+  "seed": 42,
+  "C": 1,
+  "start": 1795353927.752318,
+  "status": "FAILED",
+  "error": "Traceback (most recent call last):\n  File \"C:\\Users\\OMEN\\OneDrive\\Desktop\\jalvani\\backend\\core.py\", line 53, in train\n    validate(d)\n  File \"C:\\Users\\OMEN\\OneDrive\\Desktop\\jalvani\\backend\\core.py\", line 38, in validate\n    raise ValueError(f'Overlapping {key} across splits. Review the dataset.')\nValueError: Overlapping text across splits. Review the dataset.\n",
+  "seconds": 0.08566451072692871
+}

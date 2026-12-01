@@ -1,0 +1,12 @@
+**
+!deployment/
+!deployment/app.py
+!deployment/requirements.txt
+!deployment/index.html
+!deployment/web/
+!deployment/web/**
+!backend/
+!backend/submission.py
+!models/
+!models/production/
+!models/production/portable.joblib

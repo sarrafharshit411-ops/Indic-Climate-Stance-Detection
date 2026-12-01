@@ -1,0 +1,251 @@
+{
+  "id": "9e9b7e210aea416ca8093163588dbe15",
+  "name": "Qwen2.5-0.5B Instruct \u00b7 LoRA",
+  "status": "READY",
+  "config": {
+    "base": "Qwen/Qwen2.5-0.5B-Instruct",
+    "length": 224,
+    "lr": 4e-05,
+    "epochs": 3,
+    "batch": 6,
+    "accumulation": 3,
+    "seed": 42,
+    "rank": 16,
+    "training_mix": "Human only",
+    "schedule": "cosine",
+    "warmup": 0.08,
+    "teacher_weight": 0.45,
+    "temperature": 1.6,
+    "parent_run": "c4b3166ebadb4674bbd39749be695273"
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "validation_macro_f1": 0.5571030336753787
+    },
+    {
+      "epoch": 2,
+      "validation_macro_f1": 0.5875816623239304
+    },
+    {
+      "epoch": 3,
+      "validation_macro_f1": 0.578092903828198
+    }
+  ],
+  "archive_sha256": "efe9d1e40c48ed076ab9409cbe2f564ae13baf3c805f15b902ae56e42fb64da6",
+  "worker_pid": 15220,
+  "worker_started": 1796098768.7499352,
+  "base_validation": {
+    "Overall": {
+      "macro_f1": 0.18679549114331725,
+      "accuracy": 0.38666666666666666,
+      "weighted_f1": 0.216682769726248,
+      "confusion": [
+        [
+          0,
+          1,
+          49
+        ],
+        [
+          0,
+          0,
+          42
+        ],
+        [
+          0,
+          0,
+          58
+        ]
+      ]
+    },
+    "Bengali": {
+      "macro_f1": 0.1858974358974359,
+      "accuracy": 0.38666666666666666,
+      "weighted_f1": 0.21564102564102564,
+      "confusion": [
+        [
+          0,
+          0,
+          25
+        ],
+        [
+          0,
+          0,
+          21
+        ],
+        [
+          0,
+          0,
+          29
+        ]
+      ]
+    },
+    "Hindi": {
+      "macro_f1": 0.18770226537216828,
+      "accuracy": 0.38666666666666666,
+      "weighted_f1": 0.21773462783171518,
+      "confusion": [
+        [
+          0,
+          1,
+          24
+        ],
+        [
+          0,
+          0,
+          21
+        ],
+        [
+          0,
+          0,
+          29
+        ]
+      ]
+    }
+  },
+  "active": {
+    "epoch": 3,
+    "batch": 100,
+    "batches": 117
+  },
+  "selected_epoch": 2,
+  "validation": {
+    "Overall": {
+      "macro_f1": 0.5875816623239304,
+      "accuracy": 0.5933333333333334,
+      "weighted_f1": 0.5940814168649221,
+      "confusion": [
+        [
+          24,
+          17,
+          9
+        ],
+        [
+          8,
+          27,
+          7
+        ],
+        [
+          9,
+          11,
+          38
+        ]
+      ]
+    },
+    "Bengali": {
+      "macro_f1": 0.6039189711320859,
+      "accuracy": 0.6133333333333333,
+      "weighted_f1": 0.6115493735165867,
+      "confusion": [
+        [
+          13,
+          6,
+          6
+        ],
+        [
+          4,
+          12,
+          5
+        ],
+        [
+          3,
+          5,
+          21
+        ]
+      ]
+    },
+    "Hindi": {
+      "macro_f1": 0.5703217573603135,
+      "accuracy": 0.5733333333333334,
+      "weighted_f1": 0.5756886336705861,
+      "confusion": [
+        [
+          11,
+          11,
+          3
+        ],
+        [
+          4,
+          15,
+          2
+        ],
+        [
+          6,
+          6,
+          17
+        ]
+      ]
+    }
+  },
+  "adapter": "C:\\Users\\OMEN\\OneDrive\\Desktop\\jalvani\\models\\9e9b7e210aea416ca8093163588dbe15",
+  "seconds": 106.48418402671814,
+  "promoted": true,
+  "test": {
+    "Overall": {
+      "macro_f1": 0.5477603725026405,
+      "accuracy": 0.56,
+      "weighted_f1": 0.5575037562666428,
+      "confusion": [
+        [
+          18,
+          10,
+          14
+        ],
+        [
+          8,
+          27,
+          11
+        ],
+        [
+          9,
+          14,
+          39
+        ]
+      ]
+    },
+    "Bengali": {
+      "macro_f1": 0.5102150537634409,
+      "accuracy": 0.52,
+      "weighted_f1": 0.5193333333333334,
+      "confusion": [
+        [
+          9,
+          4,
+          8
+        ],
+        [
+          6,
+          12,
+          5
+        ],
+        [
+          4,
+          9,
+          18
+        ]
+      ]
+    },
+    "Hindi": {
+      "macro_f1": 0.5849937948152234,
+      "accuracy": 0.6,
+      "weighted_f1": 0.5952213182570326,
+      "confusion": [
+        [
+          9,
+          6,
+          6
+        ],
+        [
+          2,
+          15,
+          6
+        ],
+        [
+          5,
+          5,
+          21
+        ]
+      ]
+    }
+  }
+}

@@ -365,3 +365,16 @@ All team members are expected to participate in experiment documentation, review
 [Repository](https://github.com/sarrafharshit411-ops/Indic-Climate-Stance-Detection) · [Issues](https://github.com/sarrafharshit411-ops/Indic-Climate-Stance-Detection/issues)
 
 </div>
+
+## Jalvani AI — subsequent bilingual model and application
+
+The original milestone is documented above. Its English-source splits, Hindi and Bengali translations, notebooks, baseline scripts and E2/E3 results remain at their original paths. The subsequent project lives under [jalvani/](jalvani/README.md), with its own dependencies, training scripts, React dashboard, FastAPI services and evaluation records.
+
+| Study | Data and protocol | Results |
+|---|---|---|
+| Original milestone | English-source climate posts and translated Hindi/Bengali splits. TF-IDF baselines, XLM-R and MuRIL. | [Original experiments](results/README.md) |
+| Jalvani AI | Verified Indic archive, 2,700 train / 150 validation / 150 internal test. Frozen transfer evaluated on 396 screened GWSD rows. | [Dataset analysis](jalvani/docs/DATASET_EXPLORATION_REPORT.md) and [model training report](jalvani/docs/MODEL_TRAINING_REPORT.md) |
+
+Validation selected a 2:1 IndicBERT v2 and MuRIL blend (75.14% validation, 76.62% internal test, 54.58% transfer macro-F1). A separate four-checkpoint comparison reached 79.45% on the internal test. These studies use different evaluation populations.
+
+Start in the jalvani directory for the [examiner instructions](jalvani/docs/EXAMINER_WORKFLOW.md), [model architecture](jalvani/docs/Jalvani_Model_Architecture_Landscape.pdf) and [deployment guide](jalvani/docs/DEPLOYMENT_GUIDE.md). The live predictor and CSV exporter support Hindi and Bengali. Batch input uses Id,text and output uses Id,label in original order. The source distribution follows the project's Git exclusions: local raw datasets, large transformer checkpoints, caches and logs are outside this snapshot. The default transformer service requires its trained checkpoints on the serving machine.

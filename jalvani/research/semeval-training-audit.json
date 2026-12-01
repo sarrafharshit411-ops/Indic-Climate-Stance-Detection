@@ -1,0 +1,15 @@
+{
+  "dataset": "GWSD-semeval-research-v1.json",
+  "base": "GWSD-audited-v1.json",
+  "source": "https://alt.qcri.org/semeval2016/task6/data/uploads/stancedataset.zip",
+  "paper": "https://aclanthology.org/S16-1003/",
+  "archive_sha256": "793586cb81eeec76d08941f18d370c28e3ef63c35409ae47b47b028536be4625",
+  "sha256": "b20a29a03d9f5cc7d5459d310a7d2da631b936a610b2a0d21e717e1372f158a4",
+  "label_distribution": {
+    "AGREE": 212,
+    "NEUTRAL": 168,
+    "DISAGREE": 15
+  },
+  "external_rows": 395,
+  "near_duplicate_exclusions": []
+}

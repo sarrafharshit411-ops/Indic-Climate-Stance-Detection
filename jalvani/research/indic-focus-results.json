@@ -1,0 +1,769 @@
+{
+  "chosen": {
+    "name": "Hindi and Neutral fine-tuned ensemble",
+    "members": [
+      "ed6f5ebbbb604aec8736c94f825b3104",
+      "0a5874902c14401f907c0dce39ecfed3",
+      "d9493bd43e1349c0bae44bbf4237bc12"
+    ],
+    "weights": [
+      2,
+      1,
+      0.35
+    ],
+    "scale": [
+      1.0,
+      1.2214027581601699,
+      0.8187307530779818
+    ],
+    "uid": "focus-ensemble",
+    "kind": "grouped-ensemble",
+    "eligible_default": false,
+    "grouped_validation": {
+      "macro_f1": 0.723168638414653,
+      "accuracy": 0.72
+    },
+    "Validation": {
+      "Overall": {
+        "macro_f1": 0.7435343454173561,
+        "accuracy": 0.74,
+        "weighted_f1": 0.7400886824063891,
+        "confusion": [
+          [
+            36,
+            1,
+            13
+          ],
+          [
+            4,
+            33,
+            5
+          ],
+          [
+            7,
+            9,
+            42
+          ]
+        ]
+      },
+      "Bengali": {
+        "macro_f1": 0.7780412823891085,
+        "accuracy": 0.7733333333333333,
+        "weighted_f1": 0.7735160298638559,
+        "confusion": [
+          [
+            18,
+            0,
+            7
+          ],
+          [
+            1,
+            18,
+            2
+          ],
+          [
+            2,
+            5,
+            22
+          ]
+        ]
+      },
+      "Hindi": {
+        "macro_f1": 0.7090816141427134,
+        "accuracy": 0.7066666666666667,
+        "weighted_f1": 0.7068388330942134,
+        "confusion": [
+          [
+            18,
+            1,
+            6
+          ],
+          [
+            3,
+            15,
+            3
+          ],
+          [
+            5,
+            4,
+            20
+          ]
+        ]
+      }
+    },
+    "Internal test": {
+      "Overall": {
+        "macro_f1": 0.7673937652385927,
+        "accuracy": 0.7666666666666667,
+        "weighted_f1": 0.7663662486938349,
+        "confusion": [
+          [
+            37,
+            3,
+            2
+          ],
+          [
+            4,
+            34,
+            8
+          ],
+          [
+            13,
+            5,
+            44
+          ]
+        ]
+      },
+      "Bengali": {
+        "macro_f1": 0.7726084227189607,
+        "accuracy": 0.7733333333333333,
+        "weighted_f1": 0.7730940254919622,
+        "confusion": [
+          [
+            18,
+            2,
+            1
+          ],
+          [
+            2,
+            17,
+            4
+          ],
+          [
+            5,
+            3,
+            23
+          ]
+        ]
+      },
+      "Hindi": {
+        "macro_f1": 0.7625132598939208,
+        "accuracy": 0.76,
+        "weighted_f1": 0.7598420236638107,
+        "confusion": [
+          [
+            19,
+            1,
+            1
+          ],
+          [
+            2,
+            17,
+            4
+          ],
+          [
+            8,
+            2,
+            21
+          ]
+        ]
+      }
+    }
+  },
+  "validation_baseline": {
+    "Overall": {
+      "macro_f1": 0.7513718102651156,
+      "accuracy": 0.7466666666666667,
+      "weighted_f1": 0.7471843939331209,
+      "confusion": [
+        [
+          36,
+          0,
+          14
+        ],
+        [
+          4,
+          33,
+          5
+        ],
+        [
+          7,
+          8,
+          43
+        ]
+      ]
+    },
+    "Bengali": {
+      "macro_f1": 0.7780412823891085,
+      "accuracy": 0.7733333333333333,
+      "weighted_f1": 0.7735160298638559,
+      "confusion": [
+        [
+          18,
+          0,
+          7
+        ],
+        [
+          1,
+          18,
+          2
+        ],
+        [
+          2,
+          5,
+          22
+        ]
+      ]
+    },
+    "Hindi": {
+      "macro_f1": 0.7250377073906487,
+      "accuracy": 0.72,
+      "weighted_f1": 0.7213453996983409,
+      "confusion": [
+        [
+          18,
+          0,
+          7
+        ],
+        [
+          3,
+          15,
+          3
+        ],
+        [
+          5,
+          3,
+          21
+        ]
+      ]
+    }
+  },
+  "validation_neutral_recall": 0.7241379310344828,
+  "baseline_validation_neutral_recall": 0.7413793103448276,
+  "candidates": [
+    {
+      "config": {
+        "name": "Validation-tuned transformer ensemble",
+        "members": [
+          "ed6f5ebbbb604aec8736c94f825b3104",
+          "0a5874902c14401f907c0dce39ecfed3",
+          "c5bbd0ab1b0c4b6cace0c65c81bda282"
+        ],
+        "weights": [
+          2,
+          1,
+          0.35
+        ],
+        "scale": [
+          1.0,
+          1.2214027581601699,
+          0.8187307530779818
+        ]
+      },
+      "validation": {
+        "macro_f1": 0.7384411391675315,
+        "accuracy": 0.7333333333333333
+      }
+    },
+    {
+      "config": {
+        "name": "Validation-tuned transformer ensemble",
+        "members": [
+          "ed6f5ebbbb604aec8736c94f825b3104",
+          "0a5874902c14401f907c0dce39ecfed3",
+          "c5bbd0ab1b0c4b6cace0c65c81bda282"
+        ],
+        "weights": [
+          2,
+          1,
+          0.75
+        ],
+        "scale": [
+          1.0,
+          1.2214027581601699,
+          0.8187307530779818
+        ]
+      },
+      "validation": {
+        "macro_f1": 0.7311328293072715,
+        "accuracy": 0.7266666666666667
+      }
+    },
+    {
+      "config": {
+        "name": "Validation-tuned transformer ensemble",
+        "members": [
+          "ed6f5ebbbb604aec8736c94f825b3104",
+          "0a5874902c14401f907c0dce39ecfed3",
+          "c5bbd0ab1b0c4b6cace0c65c81bda282"
+        ],
+        "weights": [
+          2,
+          1,
+          1.25
+        ],
+        "scale": [
+          1.0,
+          1.2214027581601699,
+          0.8187307530779818
+        ]
+      },
+      "validation": {
+        "macro_f1": 0.730519978106185,
+        "accuracy": 0.7266666666666667
+      }
+    },
+    {
+      "config": {
+        "name": "Validation-tuned transformer ensemble",
+        "members": [
+          "ed6f5ebbbb604aec8736c94f825b3104",
+          "0a5874902c14401f907c0dce39ecfed3",
+          "d9493bd43e1349c0bae44bbf4237bc12"
+        ],
+        "weights": [
+          2,
+          1,
+          0.35
+        ],
+        "scale": [
+          1.0,
+          1.2214027581601699,
+          0.8187307530779818
+        ]
+      },
+      "validation": {
+        "macro_f1": 0.7435343454173561,
+        "accuracy": 0.74
+      }
+    },
+    {
+      "config": {
+        "name": "Validation-tuned transformer ensemble",
+        "members": [
+          "ed6f5ebbbb604aec8736c94f825b3104",
+          "0a5874902c14401f907c0dce39ecfed3",
+          "d9493bd43e1349c0bae44bbf4237bc12"
+        ],
+        "weights": [
+          2,
+          1,
+          0.75
+        ],
+        "scale": [
+          1.0,
+          1.2214027581601699,
+          0.8187307530779818
+        ]
+      },
+      "validation": {
+        "macro_f1": 0.7158115446940831,
+        "accuracy": 0.7133333333333334
+      }
+    },
+    {
+      "config": {
+        "name": "Validation-tuned transformer ensemble",
+        "members": [
+          "ed6f5ebbbb604aec8736c94f825b3104",
+          "0a5874902c14401f907c0dce39ecfed3",
+          "d9493bd43e1349c0bae44bbf4237bc12"
+        ],
+        "weights": [
+          2,
+          1,
+          1.25
+        ],
+        "scale": [
+          1.0,
+          1.2214027581601699,
+          0.8187307530779818
+        ]
+      },
+      "validation": {
+        "macro_f1": 0.716295786180976,
+        "accuracy": 0.7133333333333334
+      }
+    },
+    {
+      "config": {
+        "name": "Validation-tuned transformer ensemble",
+        "members": [
+          "ed6f5ebbbb604aec8736c94f825b3104",
+          "0a5874902c14401f907c0dce39ecfed3",
+          "29d3c6fa356242d1882d1808d2866bd5"
+        ],
+        "weights": [
+          2,
+          1,
+          0.35
+        ],
+        "scale": [
+          1.0,
+          1.2214027581601699,
+          0.8187307530779818
+        ]
+      },
+      "validation": {
+        "macro_f1": 0.7293300653594771,
+        "accuracy": 0.7266666666666667
+      }
+    },
+    {
+      "config": {
+        "name": "Validation-tuned transformer ensemble",
+        "members": [
+          "ed6f5ebbbb604aec8736c94f825b3104",
+          "0a5874902c14401f907c0dce39ecfed3",
+          "29d3c6fa356242d1882d1808d2866bd5"
+        ],
+        "weights": [
+          2,
+          1,
+          0.75
+        ],
+        "scale": [
+          1.0,
+          1.2214027581601699,
+          0.8187307530779818
+        ]
+      },
+      "validation": {
+        "macro_f1": 0.7284515206263174,
+        "accuracy": 0.7266666666666667
+      }
+    },
+    {
+      "config": {
+        "name": "Validation-tuned transformer ensemble",
+        "members": [
+          "ed6f5ebbbb604aec8736c94f825b3104",
+          "0a5874902c14401f907c0dce39ecfed3",
+          "29d3c6fa356242d1882d1808d2866bd5"
+        ],
+        "weights": [
+          2,
+          1,
+          1.25
+        ],
+        "scale": [
+          1.0,
+          1.2214027581601699,
+          0.8187307530779818
+        ]
+      },
+      "validation": {
+        "macro_f1": 0.733068137149058,
+        "accuracy": 0.7333333333333333
+      }
+    },
+    {
+      "config": {
+        "name": "Validation-tuned transformer ensemble",
+        "members": [
+          "ed6f5ebbbb604aec8736c94f825b3104",
+          "0a5874902c14401f907c0dce39ecfed3",
+          "c5bbd0ab1b0c4b6cace0c65c81bda282",
+          "d9493bd43e1349c0bae44bbf4237bc12",
+          "29d3c6fa356242d1882d1808d2866bd5"
+        ],
+        "weights": [
+          2,
+          1,
+          0.35,
+          0.35,
+          0.35
+        ],
+        "scale": [
+          1.0,
+          1.2214027581601699,
+          0.8187307530779818
+        ]
+      },
+      "validation": {
+        "macro_f1": 0.736157644637148,
+        "accuracy": 0.7333333333333333
+      }
+    },
+    {
+      "config": {
+        "name": "Cross-validated transformer ensemble",
+        "members": [
+          "ed6f5ebbbb604aec8736c94f825b3104",
+          "0a5874902c14401f907c0dce39ecfed3",
+          "5bc135c12cc74454a47029c19edb6008",
+          "005c84d7df7f4b87bc439249d0ca5ac0",
+          "c5bbd0ab1b0c4b6cace0c65c81bda282"
+        ],
+        "weights": [
+          2,
+          1,
+          0.5,
+          1.0,
+          0.35
+        ],
+        "scale": [
+          1.0,
+          1.2214027581601699,
+          0.8187307530779818
+        ]
+      },
+      "validation": {
+        "macro_f1": 0.7286877394636014,
+        "accuracy": 0.7266666666666667
+      }
+    },
+    {
+      "config": {
+        "name": "Cross-validated transformer ensemble",
+        "members": [
+          "ed6f5ebbbb604aec8736c94f825b3104",
+          "0a5874902c14401f907c0dce39ecfed3",
+          "5bc135c12cc74454a47029c19edb6008",
+          "005c84d7df7f4b87bc439249d0ca5ac0",
+          "c5bbd0ab1b0c4b6cace0c65c81bda282"
+        ],
+        "weights": [
+          2,
+          1,
+          0.5,
+          1.0,
+          0.75
+        ],
+        "scale": [
+          1.0,
+          1.2214027581601699,
+          0.8187307530779818
+        ]
+      },
+      "validation": {
+        "macro_f1": 0.7224338861497087,
+        "accuracy": 0.72
+      }
+    },
+    {
+      "config": {
+        "name": "Cross-validated transformer ensemble",
+        "members": [
+          "ed6f5ebbbb604aec8736c94f825b3104",
+          "0a5874902c14401f907c0dce39ecfed3",
+          "5bc135c12cc74454a47029c19edb6008",
+          "005c84d7df7f4b87bc439249d0ca5ac0",
+          "c5bbd0ab1b0c4b6cace0c65c81bda282"
+        ],
+        "weights": [
+          2,
+          1,
+          0.5,
+          1.0,
+          1.25
+        ],
+        "scale": [
+          1.0,
+          1.2214027581601699,
+          0.8187307530779818
+        ]
+      },
+      "validation": {
+        "macro_f1": 0.7161654135338346,
+        "accuracy": 0.7133333333333334
+      }
+    },
+    {
+      "config": {
+        "name": "Cross-validated transformer ensemble",
+        "members": [
+          "ed6f5ebbbb604aec8736c94f825b3104",
+          "0a5874902c14401f907c0dce39ecfed3",
+          "5bc135c12cc74454a47029c19edb6008",
+          "005c84d7df7f4b87bc439249d0ca5ac0",
+          "d9493bd43e1349c0bae44bbf4237bc12"
+        ],
+        "weights": [
+          2,
+          1,
+          0.5,
+          1.0,
+          0.35
+        ],
+        "scale": [
+          1.0,
+          1.2214027581601699,
+          0.8187307530779818
+        ]
+      },
+      "validation": {
+        "macro_f1": 0.7356800209833056,
+        "accuracy": 0.7333333333333333
+      }
+    },
+    {
+      "config": {
+        "name": "Cross-validated transformer ensemble",
+        "members": [
+          "ed6f5ebbbb604aec8736c94f825b3104",
+          "0a5874902c14401f907c0dce39ecfed3",
+          "5bc135c12cc74454a47029c19edb6008",
+          "005c84d7df7f4b87bc439249d0ca5ac0",
+          "d9493bd43e1349c0bae44bbf4237bc12"
+        ],
+        "weights": [
+          2,
+          1,
+          0.5,
+          1.0,
+          0.75
+        ],
+        "scale": [
+          1.0,
+          1.2214027581601699,
+          0.8187307530779818
+        ]
+      },
+      "validation": {
+        "macro_f1": 0.7292132001927035,
+        "accuracy": 0.7266666666666667
+      }
+    },
+    {
+      "config": {
+        "name": "Cross-validated transformer ensemble",
+        "members": [
+          "ed6f5ebbbb604aec8736c94f825b3104",
+          "0a5874902c14401f907c0dce39ecfed3",
+          "5bc135c12cc74454a47029c19edb6008",
+          "005c84d7df7f4b87bc439249d0ca5ac0",
+          "d9493bd43e1349c0bae44bbf4237bc12"
+        ],
+        "weights": [
+          2,
+          1,
+          0.5,
+          1.0,
+          1.25
+        ],
+        "scale": [
+          1.0,
+          1.2214027581601699,
+          0.8187307530779818
+        ]
+      },
+      "validation": {
+        "macro_f1": 0.7297045623635011,
+        "accuracy": 0.7266666666666667
+      }
+    },
+    {
+      "config": {
+        "name": "Cross-validated transformer ensemble",
+        "members": [
+          "ed6f5ebbbb604aec8736c94f825b3104",
+          "0a5874902c14401f907c0dce39ecfed3",
+          "5bc135c12cc74454a47029c19edb6008",
+          "005c84d7df7f4b87bc439249d0ca5ac0",
+          "29d3c6fa356242d1882d1808d2866bd5"
+        ],
+        "weights": [
+          2,
+          1,
+          0.5,
+          1.0,
+          0.35
+        ],
+        "scale": [
+          1.0,
+          1.2214027581601699,
+          0.8187307530779818
+        ]
+      },
+      "validation": {
+        "macro_f1": 0.7348027017419124,
+        "accuracy": 0.7333333333333333
+      }
+    },
+    {
+      "config": {
+        "name": "Cross-validated transformer ensemble",
+        "members": [
+          "ed6f5ebbbb604aec8736c94f825b3104",
+          "0a5874902c14401f907c0dce39ecfed3",
+          "5bc135c12cc74454a47029c19edb6008",
+          "005c84d7df7f4b87bc439249d0ca5ac0",
+          "29d3c6fa356242d1882d1808d2866bd5"
+        ],
+        "weights": [
+          2,
+          1,
+          0.5,
+          1.0,
+          0.75
+        ],
+        "scale": [
+          1.0,
+          1.2214027581601699,
+          0.8187307530779818
+        ]
+      },
+      "validation": {
+        "macro_f1": 0.7275548652753635,
+        "accuracy": 0.7266666666666667
+      }
+    },
+    {
+      "config": {
+        "name": "Cross-validated transformer ensemble",
+        "members": [
+          "ed6f5ebbbb604aec8736c94f825b3104",
+          "0a5874902c14401f907c0dce39ecfed3",
+          "5bc135c12cc74454a47029c19edb6008",
+          "005c84d7df7f4b87bc439249d0ca5ac0",
+          "29d3c6fa356242d1882d1808d2866bd5"
+        ],
+        "weights": [
+          2,
+          1,
+          0.5,
+          1.0,
+          1.25
+        ],
+        "scale": [
+          1.0,
+          1.2214027581601699,
+          0.8187307530779818
+        ]
+      },
+      "validation": {
+        "macro_f1": 0.7261781905744754,
+        "accuracy": 0.7266666666666667
+      }
+    },
+    {
+      "config": {
+        "name": "Cross-validated transformer ensemble",
+        "members": [
+          "ed6f5ebbbb604aec8736c94f825b3104",
+          "0a5874902c14401f907c0dce39ecfed3",
+          "5bc135c12cc74454a47029c19edb6008",
+          "005c84d7df7f4b87bc439249d0ca5ac0",
+          "c5bbd0ab1b0c4b6cace0c65c81bda282",
+          "d9493bd43e1349c0bae44bbf4237bc12",
+          "29d3c6fa356242d1882d1808d2866bd5"
+        ],
+        "weights": [
+          2,
+          1,
+          0.5,
+          1.0,
+          0.35,
+          0.35,
+          0.35
+        ],
+        "scale": [
+          1.0,
+          1.2214027581601699,
+          0.8187307530779818
+        ]
+      },
+      "validation": {
+        "macro_f1": 0.7352453580901858,
+        "accuracy": 0.7333333333333333
+      }
+    }
+  ],
+  "focused_runs": [
+    "29d3c6fa356242d1882d1808d2866bd5",
+    "c5bbd0ab1b0c4b6cace0c65c81bda282",
+    "d9493bd43e1349c0bae44bbf4237bc12"
+  ],
+  "promoted_families": []
+}

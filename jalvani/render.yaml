@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: gwsd-ai
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    dockerfilePath: ./Dockerfile

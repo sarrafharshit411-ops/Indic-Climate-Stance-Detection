@@ -1,0 +1,1156 @@
+{
+  "source": "C:\\Users\\OMEN\\Downloads\\Indic_Climate_Stance_Dataset_Final_Verified\\test_split.csv",
+  "test_sha256": "cd0909233084fa60b55b8be0f00bc9a1738c27994429e5aa47ef753445373c01",
+  "archive_comparison": {
+    "identical_files": [
+      "FINAL_BALANCED_INDIC_STANCE_DATASET_UTF8_BOM.csv",
+      "ambiguous_comments_for_review.csv",
+      "data_leakage_report.json",
+      "dataset_quality_report.txt",
+      "duplicate_detection_report.csv",
+      "removed_comments.csv",
+      "stance_correction_log.csv",
+      "test_split.csv",
+      "train_human_only.csv",
+      "train_reduced_synthetic_50_50.csv",
+      "train_split.csv",
+      "translation_correction_log.csv",
+      "uploaded_dataset_backup.csv",
+      "validation_split.csv"
+    ],
+    "different_files": [],
+    "extra_files": [],
+    "missing_files": []
+  },
+  "rows": 150,
+  "languages": {
+    "Hindi": 75,
+    "Bengali": 75
+  },
+  "labels": {
+    "None": 62,
+    "Against": 46,
+    "Favour": 42
+  },
+  "models": {
+    "IndicBERT v2 weighted": {
+      "members": [
+        "ed6f5ebbbb604aec8736c94f825b3104"
+      ],
+      "metrics": {
+        "Overall": {
+          "macro_f1": 0.7574662651946026,
+          "accuracy": 0.7533333333333333,
+          "weighted_f1": 0.7559656518345044,
+          "confusion": [
+            [
+              36,
+              1,
+              5
+            ],
+            [
+              4,
+              32,
+              10
+            ],
+            [
+              16,
+              1,
+              45
+            ]
+          ]
+        },
+        "Bengali": {
+          "macro_f1": 0.7526268115942029,
+          "accuracy": 0.7466666666666667,
+          "weighted_f1": 0.7493731884057971,
+          "confusion": [
+            [
+              17,
+              0,
+              4
+            ],
+            [
+              1,
+              16,
+              6
+            ],
+            [
+              7,
+              1,
+              23
+            ]
+          ]
+        },
+        "Hindi": {
+          "macro_f1": 0.763129973474801,
+          "accuracy": 0.76,
+          "weighted_f1": 0.7635119363395226,
+          "confusion": [
+            [
+              19,
+              1,
+              1
+            ],
+            [
+              3,
+              16,
+              4
+            ],
+            [
+              9,
+              0,
+              22
+            ]
+          ]
+        }
+      },
+      "matches_recorded_confusion": true
+    },
+    "MuRIL weighted": {
+      "members": [
+        "0a5874902c14401f907c0dce39ecfed3"
+      ],
+      "metrics": {
+        "Overall": {
+          "macro_f1": 0.7438846770468194,
+          "accuracy": 0.7466666666666667,
+          "weighted_f1": 0.748169560609766,
+          "confusion": [
+            [
+              32,
+              8,
+              2
+            ],
+            [
+              4,
+              35,
+              7
+            ],
+            [
+              12,
+              5,
+              45
+            ]
+          ]
+        },
+        "Bengali": {
+          "macro_f1": 0.7282944846954944,
+          "accuracy": 0.7333333333333333,
+          "weighted_f1": 0.7350129495459463,
+          "confusion": [
+            [
+              15,
+              5,
+              1
+            ],
+            [
+              2,
+              17,
+              4
+            ],
+            [
+              6,
+              2,
+              23
+            ]
+          ]
+        },
+        "Hindi": {
+          "macro_f1": 0.759005902050841,
+          "accuracy": 0.76,
+          "weighted_f1": 0.7609144662457871,
+          "confusion": [
+            [
+              17,
+              3,
+              1
+            ],
+            [
+              2,
+              18,
+              3
+            ],
+            [
+              6,
+              3,
+              22
+            ]
+          ]
+        }
+      },
+      "matches_recorded_confusion": true
+    },
+    "XLM-R weighted": {
+      "members": [
+        "5cce2f624339454394a4c9b5f41fdded"
+      ],
+      "metrics": {
+        "Overall": {
+          "macro_f1": 0.6558181248446736,
+          "accuracy": 0.6533333333333333,
+          "weighted_f1": 0.6516515932445136,
+          "confusion": [
+            [
+              32,
+              5,
+              5
+            ],
+            [
+              4,
+              31,
+              11
+            ],
+            [
+              18,
+              9,
+              35
+            ]
+          ]
+        },
+        "Bengali": {
+          "macro_f1": 0.6412399860675723,
+          "accuracy": 0.64,
+          "weighted_f1": 0.6383699059561129,
+          "confusion": [
+            [
+              16,
+              2,
+              3
+            ],
+            [
+              3,
+              14,
+              6
+            ],
+            [
+              8,
+              5,
+              18
+            ]
+          ]
+        },
+        "Hindi": {
+          "macro_f1": 0.6694175800558778,
+          "accuracy": 0.6666666666666666,
+          "weighted_f1": 0.6640257898130238,
+          "confusion": [
+            [
+              16,
+              3,
+              2
+            ],
+            [
+              1,
+              17,
+              5
+            ],
+            [
+              10,
+              4,
+              17
+            ]
+          ]
+        }
+      },
+      "matches_recorded_confusion": true
+    },
+    "Equal-weight transformer ensemble": {
+      "members": [
+        "ed6f5ebbbb604aec8736c94f825b3104",
+        "0a5874902c14401f907c0dce39ecfed3",
+        "5cce2f624339454394a4c9b5f41fdded"
+      ],
+      "metrics": {
+        "Overall": {
+          "macro_f1": 0.7407197047646487,
+          "accuracy": 0.74,
+          "weighted_f1": 0.739757610678959,
+          "confusion": [
+            [
+              34,
+              5,
+              3
+            ],
+            [
+              2,
+              33,
+              11
+            ],
+            [
+              13,
+              5,
+              44
+            ]
+          ]
+        },
+        "Bengali": {
+          "macro_f1": 0.7237842909974058,
+          "accuracy": 0.72,
+          "weighted_f1": 0.7191760225202848,
+          "confusion": [
+            [
+              17,
+              2,
+              2
+            ],
+            [
+              0,
+              16,
+              7
+            ],
+            [
+              7,
+              3,
+              21
+            ]
+          ]
+        },
+        "Hindi": {
+          "macro_f1": 0.7581156690957722,
+          "accuracy": 0.76,
+          "weighted_f1": 0.7609201124484839,
+          "confusion": [
+            [
+              17,
+              3,
+              1
+            ],
+            [
+              2,
+              17,
+              4
+            ],
+            [
+              6,
+              2,
+              23
+            ]
+          ]
+        }
+      },
+      "matches_recorded_confusion": true
+    },
+    "Validation-tuned transformer ensemble": {
+      "members": [
+        "ed6f5ebbbb604aec8736c94f825b3104",
+        "0a5874902c14401f907c0dce39ecfed3",
+        "5cce2f624339454394a4c9b5f41fdded"
+      ],
+      "metrics": {
+        "Overall": {
+          "macro_f1": 0.76619644723093,
+          "accuracy": 0.7666666666666667,
+          "weighted_f1": 0.7676593521421108,
+          "confusion": [
+            [
+              36,
+              4,
+              2
+            ],
+            [
+              5,
+              34,
+              7
+            ],
+            [
+              13,
+              4,
+              45
+            ]
+          ]
+        },
+        "Bengali": {
+          "macro_f1": 0.7703703703703703,
+          "accuracy": 0.7733333333333333,
+          "weighted_f1": 0.7739259259259258,
+          "confusion": [
+            [
+              17,
+              3,
+              1
+            ],
+            [
+              2,
+              17,
+              4
+            ],
+            [
+              5,
+              2,
+              24
+            ]
+          ]
+        },
+        "Hindi": {
+          "macro_f1": 0.7619319045447637,
+          "accuracy": 0.76,
+          "weighted_f1": 0.7611080711354309,
+          "confusion": [
+            [
+              19,
+              1,
+              1
+            ],
+            [
+              3,
+              17,
+              3
+            ],
+            [
+              8,
+              2,
+              21
+            ]
+          ]
+        }
+      },
+      "matches_recorded_confusion": true
+    },
+    "mBERT": {
+      "members": [
+        "1c9c56aceec44a8c955725884be6daee"
+      ],
+      "metrics": {
+        "Overall": {
+          "macro_f1": 0.6330777138729127,
+          "accuracy": 0.64,
+          "weighted_f1": 0.6410025839793282,
+          "confusion": [
+            [
+              26,
+              9,
+              7
+            ],
+            [
+              7,
+              27,
+              12
+            ],
+            [
+              15,
+              4,
+              43
+            ]
+          ]
+        },
+        "Bengali": {
+          "macro_f1": 0.6211640211640211,
+          "accuracy": 0.6266666666666667,
+          "weighted_f1": 0.6271746031746032,
+          "confusion": [
+            [
+              13,
+              4,
+              4
+            ],
+            [
+              3,
+              13,
+              7
+            ],
+            [
+              8,
+              2,
+              21
+            ]
+          ]
+        },
+        "Hindi": {
+          "macro_f1": 0.6451509631837501,
+          "accuracy": 0.6533333333333333,
+          "weighted_f1": 0.6550713694320252,
+          "confusion": [
+            [
+              13,
+              5,
+              3
+            ],
+            [
+              4,
+              14,
+              5
+            ],
+            [
+              7,
+              2,
+              22
+            ]
+          ]
+        }
+      },
+      "matches_recorded_confusion": true
+    },
+    "IndicBERT v2 checkpoint average": {
+      "members": [
+        "ed6f5ebbbb604aec8736c94f825b3104",
+        "5bc135c12cc74454a47029c19edb6008"
+      ],
+      "metrics": {
+        "Overall": {
+          "macro_f1": 0.7350702772140568,
+          "accuracy": 0.7333333333333333,
+          "weighted_f1": 0.7351677975250941,
+          "confusion": [
+            [
+              36,
+              4,
+              2
+            ],
+            [
+              5,
+              32,
+              9
+            ],
+            [
+              18,
+              2,
+              42
+            ]
+          ]
+        },
+        "Bengali": {
+          "macro_f1": 0.7076348880860159,
+          "accuracy": 0.7066666666666667,
+          "weighted_f1": 0.707374496848181,
+          "confusion": [
+            [
+              17,
+              3,
+              1
+            ],
+            [
+              2,
+              16,
+              5
+            ],
+            [
+              9,
+              2,
+              20
+            ]
+          ]
+        },
+        "Hindi": {
+          "macro_f1": 0.763129973474801,
+          "accuracy": 0.76,
+          "weighted_f1": 0.7635119363395226,
+          "confusion": [
+            [
+              19,
+              1,
+              1
+            ],
+            [
+              3,
+              16,
+              4
+            ],
+            [
+              9,
+              0,
+              22
+            ]
+          ]
+        }
+      },
+      "matches_recorded_confusion": true
+    },
+    "Earlier mDeBERTa blend": {
+      "members": [
+        "ed6f5ebbbb604aec8736c94f825b3104",
+        "0a5874902c14401f907c0dce39ecfed3",
+        "005c84d7df7f4b87bc439249d0ca5ac0"
+      ],
+      "metrics": {
+        "Overall": {
+          "macro_f1": 0.7748473748473749,
+          "accuracy": 0.7733333333333333,
+          "weighted_f1": 0.7725554912923334,
+          "confusion": [
+            [
+              37,
+              3,
+              2
+            ],
+            [
+              3,
+              36,
+              7
+            ],
+            [
+              13,
+              6,
+              43
+            ]
+          ]
+        },
+        "Bengali": {
+          "macro_f1": 0.7748593788212276,
+          "accuracy": 0.7733333333333333,
+          "weighted_f1": 0.7724568354120813,
+          "confusion": [
+            [
+              18,
+              2,
+              1
+            ],
+            [
+              1,
+              18,
+              4
+            ],
+            [
+              5,
+              4,
+              22
+            ]
+          ]
+        },
+        "Hindi": {
+          "macro_f1": 0.776060606060606,
+          "accuracy": 0.7733333333333333,
+          "weighted_f1": 0.7737090909090909,
+          "confusion": [
+            [
+              19,
+              1,
+              1
+            ],
+            [
+              2,
+              18,
+              3
+            ],
+            [
+              8,
+              2,
+              21
+            ]
+          ]
+        }
+      },
+      "matches_recorded_confusion": true
+    },
+    "Cross-validated transformer ensemble": {
+      "members": [
+        "ed6f5ebbbb604aec8736c94f825b3104",
+        "0a5874902c14401f907c0dce39ecfed3",
+        "5bc135c12cc74454a47029c19edb6008",
+        "005c84d7df7f4b87bc439249d0ca5ac0"
+      ],
+      "metrics": {
+        "Overall": {
+          "macro_f1": 0.7945031257461269,
+          "accuracy": 0.7933333333333333,
+          "weighted_f1": 0.792813588504518,
+          "confusion": [
+            [
+              37,
+              3,
+              2
+            ],
+            [
+              3,
+              39,
+              4
+            ],
+            [
+              13,
+              6,
+              43
+            ]
+          ]
+        },
+        "Bengali": {
+          "macro_f1": 0.8146320346320346,
+          "accuracy": 0.8133333333333334,
+          "weighted_f1": 0.8114528138528139,
+          "confusion": [
+            [
+              18,
+              2,
+              1
+            ],
+            [
+              0,
+              21,
+              2
+            ],
+            [
+              5,
+              4,
+              22
+            ]
+          ]
+        },
+        "Hindi": {
+          "macro_f1": 0.7756387403446228,
+          "accuracy": 0.7733333333333333,
+          "weighted_f1": 0.7751729055258467,
+          "confusion": [
+            [
+              19,
+              1,
+              1
+            ],
+            [
+              3,
+              18,
+              2
+            ],
+            [
+              8,
+              2,
+              21
+            ]
+          ]
+        }
+      },
+      "matches_recorded_confusion": true
+    },
+    "mDeBERTa NLI": {
+      "members": [
+        "005c84d7df7f4b87bc439249d0ca5ac0"
+      ],
+      "metrics": {
+        "Overall": {
+          "macro_f1": 0.7642063884765519,
+          "accuracy": 0.76,
+          "weighted_f1": 0.7590492055638023,
+          "confusion": [
+            [
+              33,
+              2,
+              7
+            ],
+            [
+              0,
+              38,
+              8
+            ],
+            [
+              11,
+              8,
+              43
+            ]
+          ]
+        },
+        "Bengali": {
+          "macro_f1": 0.7770540453551108,
+          "accuracy": 0.7733333333333333,
+          "weighted_f1": 0.7710458297192173,
+          "confusion": [
+            [
+              17,
+              1,
+              3
+            ],
+            [
+              0,
+              20,
+              3
+            ],
+            [
+              5,
+              5,
+              21
+            ]
+          ]
+        },
+        "Hindi": {
+          "macro_f1": 0.7512878219554889,
+          "accuracy": 0.7466666666666667,
+          "weighted_f1": 0.7470387596899225,
+          "confusion": [
+            [
+              16,
+              1,
+              4
+            ],
+            [
+              0,
+              18,
+              5
+            ],
+            [
+              6,
+              3,
+              22
+            ]
+          ]
+        }
+      },
+      "matches_recorded_confusion": true
+    },
+    "XLM-R NLI": {
+      "members": [
+        "5a54462e86424e29a1effd827d288a5f"
+      ],
+      "metrics": {
+        "Overall": {
+          "macro_f1": 0.6874515814332498,
+          "accuracy": 0.6866666666666666,
+          "weighted_f1": 0.682531873394278,
+          "confusion": [
+            [
+              32,
+              7,
+              3
+            ],
+            [
+              2,
+              37,
+              7
+            ],
+            [
+              17,
+              11,
+              34
+            ]
+          ]
+        },
+        "Bengali": {
+          "macro_f1": 0.6419753086419753,
+          "accuracy": 0.64,
+          "weighted_f1": 0.6360493827160494,
+          "confusion": [
+            [
+              15,
+              4,
+              2
+            ],
+            [
+              1,
+              17,
+              5
+            ],
+            [
+              8,
+              7,
+              16
+            ]
+          ]
+        },
+        "Hindi": {
+          "macro_f1": 0.7335470085470085,
+          "accuracy": 0.7333333333333333,
+          "weighted_f1": 0.7298205128205129,
+          "confusion": [
+            [
+              17,
+              3,
+              1
+            ],
+            [
+              1,
+              20,
+              2
+            ],
+            [
+              9,
+              4,
+              18
+            ]
+          ]
+        }
+      },
+      "matches_recorded_confusion": true
+    },
+    "Hindi and Neutral fine-tuned ensemble": {
+      "members": [
+        "ed6f5ebbbb604aec8736c94f825b3104",
+        "0a5874902c14401f907c0dce39ecfed3",
+        "d9493bd43e1349c0bae44bbf4237bc12"
+      ],
+      "metrics": {
+        "Overall": {
+          "macro_f1": 0.7673937652385927,
+          "accuracy": 0.7666666666666667,
+          "weighted_f1": 0.7663662486938349,
+          "confusion": [
+            [
+              37,
+              3,
+              2
+            ],
+            [
+              4,
+              34,
+              8
+            ],
+            [
+              13,
+              5,
+              44
+            ]
+          ]
+        },
+        "Bengali": {
+          "macro_f1": 0.7726084227189607,
+          "accuracy": 0.7733333333333333,
+          "weighted_f1": 0.7730940254919622,
+          "confusion": [
+            [
+              18,
+              2,
+              1
+            ],
+            [
+              2,
+              17,
+              4
+            ],
+            [
+              5,
+              3,
+              23
+            ]
+          ]
+        },
+        "Hindi": {
+          "macro_f1": 0.7625132598939208,
+          "accuracy": 0.76,
+          "weighted_f1": 0.7598420236638107,
+          "confusion": [
+            [
+              19,
+              1,
+              1
+            ],
+            [
+              2,
+              17,
+              4
+            ],
+            [
+              8,
+              2,
+              21
+            ]
+          ]
+        }
+      },
+      "matches_recorded_confusion": true
+    },
+    "Character SVM": {
+      "members": [
+        "character-svm"
+      ],
+      "metrics": {
+        "Overall": {
+          "macro_f1": 0.6338624338624338,
+          "accuracy": 0.6333333333333333,
+          "weighted_f1": 0.635978835978836,
+          "confusion": [
+            [
+              32,
+              5,
+              5
+            ],
+            [
+              13,
+              29,
+              4
+            ],
+            [
+              18,
+              10,
+              34
+            ]
+          ]
+        },
+        "Bengali": {
+          "macro_f1": 0.642277475610809,
+          "accuracy": 0.64,
+          "weighted_f1": 0.6416455149788484,
+          "confusion": [
+            [
+              16,
+              2,
+              3
+            ],
+            [
+              5,
+              15,
+              3
+            ],
+            [
+              10,
+              4,
+              17
+            ]
+          ]
+        },
+        "Hindi": {
+          "macro_f1": 0.62637863458208,
+          "accuracy": 0.6266666666666667,
+          "weighted_f1": 0.6312788259958071,
+          "confusion": [
+            [
+              16,
+              3,
+              2
+            ],
+            [
+              8,
+              14,
+              1
+            ],
+            [
+              8,
+              6,
+              17
+            ]
+          ]
+        }
+      },
+      "matches_recorded_confusion": true
+    },
+    "Qwen2.5-0.5B Instruct \u00b7 LoRA": {
+      "members": [
+        "9e9b7e210aea416ca8093163588dbe15"
+      ],
+      "metrics": {
+        "Overall": {
+          "macro_f1": 0.5300482374768088,
+          "accuracy": 0.54,
+          "weighted_f1": 0.5383235126777984,
+          "confusion": [
+            [
+              18,
+              11,
+              13
+            ],
+            [
+              7,
+              26,
+              13
+            ],
+            [
+              10,
+              15,
+              37
+            ]
+          ]
+        },
+        "Bengali": {
+          "macro_f1": 0.49880047980807674,
+          "accuracy": 0.5066666666666667,
+          "weighted_f1": 0.5066426762628282,
+          "confusion": [
+            [
+              9,
+              4,
+              8
+            ],
+            [
+              6,
+              12,
+              5
+            ],
+            [
+              5,
+              9,
+              17
+            ]
+          ]
+        },
+        "Hindi": {
+          "macro_f1": 0.5616666666666666,
+          "accuracy": 0.5733333333333334,
+          "weighted_f1": 0.5700666666666667,
+          "confusion": [
+            [
+              9,
+              7,
+              5
+            ],
+            [
+              1,
+              14,
+              8
+            ],
+            [
+              5,
+              6,
+              20
+            ]
+          ]
+        }
+      },
+      "matches_recorded_confusion": false,
+      "batch_12_comparison": {
+        "metrics": {
+          "Overall": {
+            "macro_f1": 0.5477603725026405,
+            "accuracy": 0.56,
+            "weighted_f1": 0.5575037562666428,
+            "confusion": [
+              [
+                18,
+                10,
+                14
+              ],
+              [
+                8,
+                27,
+                11
+              ],
+              [
+                9,
+                14,
+                39
+              ]
+            ]
+          },
+          "Bengali": {
+            "macro_f1": 0.5102150537634409,
+            "accuracy": 0.52,
+            "weighted_f1": 0.5193333333333334,
+            "confusion": [
+              [
+                9,
+                4,
+                8
+              ],
+              [
+                6,
+                12,
+                5
+              ],
+              [
+                4,
+                9,
+                18
+              ]
+            ]
+          },
+          "Hindi": {
+            "macro_f1": 0.5849937948152234,
+            "accuracy": 0.6,
+            "weighted_f1": 0.5952213182570326,
+            "confusion": [
+              [
+                9,
+                6,
+                6
+              ],
+              [
+                2,
+                15,
+                6
+              ],
+              [
+                5,
+                5,
+                21
+              ]
+            ]
+          }
+        },
+        "matches_previous_report": true
+      }
+    }
+  }
+}

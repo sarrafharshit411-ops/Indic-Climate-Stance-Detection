@@ -1,0 +1,32 @@
+{
+  "prepared": {
+    "balanced": {
+      "difficult_human_neutral": 14,
+      "num_train": 1400,
+      "hindi": 700,
+      "neutral": 530,
+      "max_weight": 2.30985,
+      "splits": {
+        "train": 1400,
+        "validation": 150,
+        "test": 150
+      }
+    },
+    "human": {
+      "difficult_human_neutral": 14,
+      "num_train": 700,
+      "hindi": 350,
+      "neutral": 298,
+      "max_weight": 2.30985,
+      "splits": {
+        "train": 700,
+        "validation": 150,
+        "test": 150
+      }
+    }
+  },
+  "teacher_members": [
+    "ed6f5ebbbb604aec8736c94f825b3104",
+    "0a5874902c14401f907c0dce39ecfed3"
+  ]
+}

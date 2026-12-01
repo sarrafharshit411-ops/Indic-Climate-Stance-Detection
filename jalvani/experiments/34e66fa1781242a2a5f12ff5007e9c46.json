@@ -1,0 +1,157 @@
+{
+  "id": "34e66fa1781242a2a5f12ff5007e9c46",
+  "model": "MuRIL weighted",
+  "status": "READY",
+  "dataset": "GWSD-overlap-filtered.json",
+  "language": "All",
+  "start": 1795377953.0680788,
+  "config": {
+    "base": "google/muril-base-cased",
+    "length": 128,
+    "seeds": [
+      42
+    ],
+    "epochs": 5,
+    "lr": 2e-05,
+    "batch": 8,
+    "effective_batch": 16,
+    "weight_power": 1,
+    "freeze_word_embeddings": true
+  },
+  "checkpoint": "C:\\Users\\OMEN\\OneDrive\\Desktop\\jalvani\\models\\34e66fa1781242a2a5f12ff5007e9c46",
+  "epochs": [
+    {
+      "seed": 42,
+      "epoch": 1,
+      "validation_macro_f1": 0.5401609765730124
+    },
+    {
+      "seed": 42,
+      "epoch": 2,
+      "validation_macro_f1": 0.5904577599388379
+    },
+    {
+      "seed": 42,
+      "epoch": 3,
+      "validation_macro_f1": 0.6244784934559631
+    },
+    {
+      "seed": 42,
+      "epoch": 4,
+      "validation_macro_f1": 0.6002457556838025
+    },
+    {
+      "seed": 42,
+      "epoch": 5,
+      "validation_macro_f1": 0.6161809763884037
+    }
+  ],
+  "family": "notebook-replacement",
+  "progress": {
+    "epoch": 5,
+    "stage": "train seed 42",
+    "batch": 600,
+    "batches": 610
+  },
+  "validation": {
+    "AGREE": {
+      "precision": 0.6601941747572816,
+      "recall": 0.5461847389558233,
+      "f1-score": 0.5978021978021978,
+      "support": 249.0
+    },
+    "DISAGREE": {
+      "precision": 0.6444444444444445,
+      "recall": 0.5370370370370371,
+      "f1-score": 0.5858585858585859,
+      "support": 108.0
+    },
+    "NEUTRAL": {
+      "precision": 0.6238244514106583,
+      "recall": 0.7713178294573644,
+      "f1-score": 0.6897746967071057,
+      "support": 258.0
+    },
+    "accuracy": 0.6390243902439025,
+    "macro avg": {
+      "precision": 0.6428210235374615,
+      "recall": 0.6181798684834082,
+      "f1-score": 0.6244784934559631,
+      "support": 615.0
+    },
+    "weighted avg": {
+      "precision": 0.6421708259813219,
+      "recall": 0.6390243902439025,
+      "f1-score": 0.6342883679283052,
+      "support": 615.0
+    },
+    "confusion": [
+      [
+        136,
+        18,
+        95
+      ],
+      [
+        25,
+        58,
+        25
+      ],
+      [
+        45,
+        14,
+        199
+      ]
+    ]
+  },
+  "test": {
+    "AGREE": {
+      "precision": 0.7277486910994765,
+      "recall": 0.5720164609053497,
+      "f1-score": 0.6405529953917051,
+      "support": 243.0
+    },
+    "DISAGREE": {
+      "precision": 0.5416666666666666,
+      "recall": 0.49523809523809526,
+      "f1-score": 0.5174129353233831,
+      "support": 105.0
+    },
+    "NEUTRAL": {
+      "precision": 0.632258064516129,
+      "recall": 0.7871485943775101,
+      "f1-score": 0.7012522361359571,
+      "support": 249.0
+    },
+    "accuracy": 0.6482412060301508,
+    "macro avg": {
+      "precision": 0.6338911407607574,
+      "recall": 0.618134383506985,
+      "f1-score": 0.6197393889503484,
+      "support": 597.0
+    },
+    "weighted avg": {
+      "precision": 0.6551929480765308,
+      "recall": 0.6482412060301508,
+      "f1-score": 0.644211964634829,
+      "support": 597.0
+    },
+    "confusion": [
+      [
+        139,
+        26,
+        78
+      ],
+      [
+        17,
+        52,
+        36
+      ],
+      [
+        35,
+        18,
+        196
+      ]
+    ]
+  },
+  "seconds": 294.28480768203735
+}
